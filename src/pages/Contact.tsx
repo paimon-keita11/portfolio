@@ -1,6 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
 import github from "devicon/icons/github/github-original.svg";
-import linkedin from "devicon/icons/linkedin/linkedin-original.svg";
 import x from "devicon/icons/twitter/twitter-original.svg";
 import { contactLinks } from "../data/content";
 import { useLanguage } from "../data/language";
@@ -9,7 +8,6 @@ import s from "./Contact.module.css";
 
 const icons: Record<string, string> = {
   GitHub: github,
-  LinkedIn: linkedin,
   X: x,
 };
 export function Brand({ name }: { name: string }) {
@@ -27,14 +25,7 @@ export function Brand({ name }: { name: string }) {
         <circle cx="18" cy="6.3" r="1.2" stroke="none" fill="currentColor" />
       </svg>
     );
-  if (icons[name])
-    return (
-      <img
-        src={icons[name]}
-        alt=""
-        className={name === "LinkedIn" ? undefined : s.mono}
-      />
-    );
+  if (icons[name]) return <img src={icons[name]} alt="" className={s.mono} />;
   return <b>{name[0]}</b>;
 }
 export default function Contact() {
@@ -67,13 +58,7 @@ export default function Contact() {
                   <Brand name={name} />
                 </span>
                 <strong>{name}</strong>
-                <small>
-                  {name === "LinkedIn"
-                    ? en
-                      ? "Profile"
-                      : "プロフィール"
-                    : "@" + new URL(url).pathname.split("/")[1]}
-                </small>
+                <small>{"@" + new URL(url).pathname.split("/")[1]}</small>
                 <ArrowUpRight aria-hidden size={19} />
                 <span className={s.reader}>
                   {en ? "Opens in a new tab" : "新しいタブで開きます"}

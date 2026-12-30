@@ -12,8 +12,6 @@ export const social: Record<string, string> = {
   Qiita: "https://qiita.com/keitakei777",
 };
 export const contactLinks = {
-  LinkedIn:
-    "https://www.linkedin.com/in/%E7%94%A8%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88-amazon-b15652459/",
   X: "https://x.com/paimonkeita11",
   Instagram: "https://www.instagram.com/paimonkeita/",
   ...social,
