@@ -147,13 +147,6 @@
     "tags": ["E++", "EDR", "サーバー", "要塞ホスト", "Security"]
   },
   {
-    "title": "苦労して修正したバッチ、実は本番で動いていなかった話",
-    "url": "https://qiita.com/keitakei777/items/ebd9d31b192147acfbe9",
-    "date": "2026-12-12T12:33:04+09:00",
-    "likes": 0,
-    "tags": ["技術的負債", "レガシーシステム", "モダナイゼーション", "MESCIUS"]
-  },
-  {
     "title": "掲示板を想定してファイアウォールの種類とフォールスポジティブについて整理する",
     "url": "https://qiita.com/keitakei777/items/6fbc70571ad262b499bd",
     "date": "2026-12-11T00:16:37+09:00",
@@ -1399,7 +1392,7 @@
     ]
   },
   {
-    "title": "オンプレとクラウド、どっちがいい？   〜自社システムの現状から考える最適なITインフラ〜",
+    "title": "オンプレとクラウド、どっちがいい？ を考える",
     "url": "https://qiita.com/keitakei777/items/a6cd39c90c66ca67c614",
     "date": "2025-11-06T01:18:28+09:00",
     "likes": 0,
@@ -1798,7 +1791,7 @@
     "tags": ["PHP", "API", "Docker", "pay.jp", "AdventCalendar2024"]
   },
   {
-    "title": "開発で失敗したけど、デバック力を身につけられたお話 / A story of failure in development but learning debugging skills (日本語/英語)",
+    "title": "開発で失敗したけど、デバック力を身につけられたお話",
     "url": "https://qiita.com/keitakei777/items/a5dae6c05170512b08a4",
     "date": "2024-12-03T13:25:34+09:00",
     "likes": 3,
