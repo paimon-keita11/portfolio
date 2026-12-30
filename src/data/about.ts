@@ -2,8 +2,16 @@ export const stories = [
   {
     id: "build",
     title: "I Build.",
-    ja: ["Webアプリケーションの|開発に携わっています。"],
-    en: ["I develop web applications."],
+    ja: [
+      "C#を中心としたWebアプリケーションの開発に携わっています。",
+      "ECサイトのカスタマイズやバッチ開発、既存機能のリプレース、新規画面の構築などを経験してきました。",
+      "また、Windows ServerやIISの運用・保守、ISMSの運用・外部監査対応、PCI DSSに関する調査などにも携わってきました。",
+    ],
+    en: [
+      "I develop web applications primarily in C#.",
+      "I’ve customized e-commerce sites, developed batch jobs, replaced existing features and built new screens.",
+      "I’ve also operated and maintained Windows Server and IIS, helped run an information security management system (ISMS), supported external audits and researched PCI DSS.",
+    ],
     alt: [
       "窓辺のデスクでコードを書く私を見上げる、水色のバンダナを着けた柴犬",
       "A Shiba in a blue bandana looks up as I write code by the window.",
@@ -135,8 +143,22 @@ export const experience = [
   },
   {
     id: "part-time",
-    ja: ["アルバイト", "接客・調理の経験", "白茶の犬", "ガソリンスタンド", "定食屋のキッチン", "スポーツジムの受付"],
-    en: ["Part-time work", "Customer service and kitchen work", "Cream dog", "Gas station", "Kitchen at a Japanese diner", "Gym reception"],
+    ja: [
+      "アルバイト",
+      "接客・調理の経験",
+      "白茶の犬",
+      "ガソリンスタンド",
+      "定食屋のキッチン",
+      "スポーツジムの受付",
+    ],
+    en: [
+      "Part-time work",
+      "Customer service and kitchen work",
+      "Cream dog",
+      "Gas station",
+      "Kitchen at a Japanese diner",
+      "Gym reception",
+    ],
   },
 ] as const;
 export const artwork = (file: string) => "./images/about/" + file + ".webp";

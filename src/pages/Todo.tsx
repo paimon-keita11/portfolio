@@ -17,7 +17,7 @@ export default function Todo() {
   const done = goals.filter((g) => g.done).length;
   return (
     <article className={catalog.page}>
-      <h1 lang="en">TODO</h1>
+      <h1>{en ? "Goals" : "目標"}</h1>
       <div className={s.layout}>
         <div className={s.intro}>
           <img

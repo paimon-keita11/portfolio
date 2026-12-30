@@ -6,12 +6,25 @@ type Props = {
   title: string;
   filterLabel: string;
   paused: boolean;
+  onChange?: (index: number) => void;
   tabs: Tab[];
   children: (index: number) => ReactNode;
 };
-export function Catalog({ title, filterLabel, paused, tabs, children }: Props) {
+export function Catalog({
+  title,
+  filterLabel,
+  paused,
+  tabs,
+  children,
+  onChange,
+}: Props) {
   const prefix = useId();
   const [index, setIndex] = useState(0);
+  function choose(next: number) {
+    if (next === index) return;
+    setIndex(next);
+    onChange?.(next);
+  }
   function keys(e: KeyboardEvent<HTMLButtonElement>) {
     const next: Record<string, number> = {
       ArrowRight: (index + 1) % tabs.length,
@@ -22,7 +35,7 @@ export function Catalog({ title, filterLabel, paused, tabs, children }: Props) {
     const target = next[e.key];
     if (target === undefined) return;
     e.preventDefault();
-    setIndex(target);
+    choose(target);
     document.getElementById(prefix + "-tab-" + target)?.focus();
   }
   return (
@@ -43,7 +56,7 @@ export function Catalog({ title, filterLabel, paused, tabs, children }: Props) {
             aria-selected={index === i}
             tabIndex={index === i ? 0 : -1}
             onKeyDown={keys}
-            onClick={() => setIndex(i)}
+            onClick={() => choose(i)}
           >
             {tab.label}
           </button>

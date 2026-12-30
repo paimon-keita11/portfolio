@@ -1206,3 +1206,27 @@ footer {
 
 .privacy {position:fixed;z-index:50;right:calc(var(--edge) + 18px);bottom:calc(var(--edge) + 12px);padding:10px 0;font-size:12px;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:480px){.credit{left:auto;right:calc(var(--edge) + 18px);bottom:calc(var(--edge) + 48px)}}
+
+@media (max-width: 550px) {
+  [data-page] > :is(.pause, button[aria-pressed]) {
+    transition-property: background-color, color, border-color;
+  }
+  [data-page="About"] header {
+    width: calc(100% - 32px);
+    padding-inline: 10px;
+    gap: 3px;
+  }
+  [data-page="About"] > :is(.pause, button[aria-pressed]) {
+    top: 28px;
+    bottom: auto;
+    z-index: 201;
+    left: 65px;
+    width: 33px;
+    height: 33px;
+    justify-content: center;
+    align-items: center;
+  }
+  [data-page="About"] > button[aria-pressed] {
+    left: 101px;
+  }
+}

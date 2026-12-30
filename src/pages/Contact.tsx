@@ -1,3 +1,4 @@
+import { track } from "../analytics";
 import { ArrowUpRight } from "lucide-react";
 import github from "devicon/icons/github/github-original.svg";
 import x from "devicon/icons/twitter/twitter-original.svg";
@@ -53,7 +54,14 @@ export default function Contact() {
         <ul className={s.list}>
           {Object.entries(contactLinks).map(([name, url]) => (
             <li key={name}>
-              <a href={url} target="_blank" rel="noopener noreferrer">
+              <a
+                onClick={() =>
+                  track("social_link_click", { social_network: name })
+                }
+                href={url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <span className={s.brand} aria-hidden>
                   <Brand name={name} />
                 </span>

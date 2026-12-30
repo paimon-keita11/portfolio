@@ -159,6 +159,27 @@ export const events = [
 ];
 export const works: Work[] = [
   {
+    title: "Personal Portfolio Website",
+    category: "Web Applications",
+    url: "https://paimon-keita11.github.io/portfolio/",
+    github: "https://github.com/paimon-keita11/portfolio",
+    summary:
+      "自身の経歴、保有資格、技術記事、OSS活動、CTF参加実績などを紹介するために制作した個人ポートフォリオサイトです。",
+    summaryEn:
+      "I built this portfolio to share my experience, certifications, technical articles, open-source contributions and CTF participation.",
+    role: "日英切り替え、ダークモード、アニメーション、天気情報の取得、Qiita記事の表示、GitHub Pagesでの公開、GA4の計測コード実装",
+    roleEn:
+      "Japanese and English support, dark mode, animation, local weather, Qiita articles, GitHub Pages deployment and GA4 instrumentation",
+    tech: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "React Router",
+      "CSS Modules",
+      "GSAP",
+    ],
+  },
+  {
     category: "OSS Contributions",
     title: "Mailpit #796",
     date: "2026-12-11",

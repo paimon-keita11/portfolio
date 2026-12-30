@@ -1,3 +1,4 @@
+import { track } from "../analytics";
 import { useState, useRef, useEffect, useMemo } from "react";
 import {
   ArrowUpRight,
@@ -40,11 +41,17 @@ export function Works({ paused }: { paused: boolean }) {
   const { en, label } = useLanguage();
   const [item, select] = useState<Work>();
   const dialog = useRef<HTMLDialogElement>(null);
-  const choices = ["All", ...categories];
+  const choices = [
+    "All",
+    ...categories.filter((category) =>
+      works.some((w) => w.category === category),
+    ),
+  ];
   return (
     <>
       <Catalog
         title="Works"
+        onChange={(i) => track("work_filter_change", { category: choices[i] })}
         paused={paused}
         filterLabel={en ? "Project category" : "制作物の分野"}
         tabs={choices.map((k) => ({
@@ -92,6 +99,11 @@ export function Works({ paused }: { paused: boolean }) {
                       onClick={() => {
                         select(w);
                         dialog.current?.showModal();
+                        if (dialog.current?.open)
+                          track("work_detail_view", {
+                            target_id: w.title,
+                            category: w.category,
+                          });
                       }}
                     >
                       {w.thumbnail && <img alt="" src={w.thumbnail} />}{" "}
@@ -103,7 +115,8 @@ export function Works({ paused }: { paused: boolean }) {
                       <span className={styles.projectName}>
                         <strong>{w.title}</strong>
                         <small>
-                          {w.date?.replaceAll("-", ".")}{w.date && (w.merged || w.proof) && " · "}
+                          {w.date?.replaceAll("-", ".")}
+                          {w.date && (w.merged || w.proof) && " · "}
                           {w.merged
                             ? en
                               ? "Merged"
@@ -215,6 +228,11 @@ export function Certifications({ paused }: { paused: boolean }) {
   return (
     <Catalog
       title="Certifications"
+      onChange={(i) =>
+        track("certification_filter_change", {
+          category: i ? groups[i - 1][0] : "All",
+        })
+      }
       paused={paused}
       filterLabel={en ? "Certification category" : "資格の分野"}
       tabs={[
@@ -321,7 +339,13 @@ export function Articles() {
   };
   return (
     <>
-      <a href={social.Qiita}>Qiita ↗</a>　{period}
+      <a
+        onClick={() => track("social_link_click", { social_network: "Qiita" })}
+        href={social.Qiita}
+      >
+        Qiita ↗
+      </a>
+      　{period}
       <div className={s.stats}>
         {Object.entries(annual).map(([key, n]) => (
           <div key={key}>
@@ -386,7 +410,16 @@ export function Articles() {
         <p>{en ? "No matching articles." : "該当する記事はありません。"}</p>
       )}
       {items.slice(page * 8, page * 8 + 8).map((a) => (
-        <a key={a.url} href={a.url} className={s.row}>
+        <a
+          onClick={() =>
+            track("article_click", {
+              target_id: a.url.match(/items\/([a-f0-9]+)/)?.[1] ?? "qiita",
+            })
+          }
+          key={a.url}
+          href={a.url}
+          className={s.row}
+        >
           <small>
             {a.date.slice(0, 10)}　<Heart size={14} /> {a.likes}
           </small>

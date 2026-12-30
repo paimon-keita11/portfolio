@@ -172,6 +172,8 @@
   font-size: 24px;
 }
 .inside button {
+  background: var(--surface, white);
+  color: var(--ink);
   position: absolute;
   right: 14px;
   top: 14px;

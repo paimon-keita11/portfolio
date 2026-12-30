@@ -3,7 +3,8 @@ import { intro, career, vision, award, roles, specialty } from "./content";
 export const Language = createContext(false);
 const japanese: Record<string, string> = {
   Home: "ホーム",
-  Privacy:"プライバシーポリシー",
+  TODO: "目標",
+  Privacy: "プライバシーポリシー",
   About: "自己紹介",
   Skills: "スキル",
   Works: "制作物",
@@ -24,6 +25,7 @@ const japanese: Record<string, string> = {
   Programming: "プログラミング",
 };
 const english: Record<string, string> = {
+  TODO: "Goals",
   "PCI DSS関連調査": "PCI DSS research",
   実務: "Professional",
   情報セキュリティマネジメント試験:

@@ -8,9 +8,45 @@ export default function Privacy() {
       <h1>{en ? "Privacy Policy" : "プライバシーポリシー"}</h1>
       <p>
         {en
-          ? "KEITA runs this portfolio. It currently uses no Google Analytics or advertising cookies."
-          : "このサイトはKEITAが運営する個人ポートフォリオです。現在、Google Analyticsや広告用Cookieは使用していません。"}
+          ? "KEITA runs this portfolio."
+          : "このサイトはKEITAが運営する個人ポートフォリオです。"}
       </p>
+      <h2>
+        {en ? "Google Analytics 4" : "アクセス解析（Google Analytics 4）"}
+      </h2>
+      <p>
+        {en
+          ? "The public site uses Google Analytics 4 (GA4) to understand visits and improve navigation and content. Google may use cookies and similar identifiers. Information sent to Google includes pages viewed, the referring page or site, browser and device information, navigation and link clicks, filters and display changes."
+          : "公開サイトでは、アクセス状況の分析とサイトの改善のためにGoogle Analytics 4（GA4）を利用します。GoogleはCookieなどの識別子を利用することがあります。閲覧ページ、参照元のページやサイト、ブラウザや端末に関する情報、ページ移動、リンクのクリック、絞り込みや表示設定の変更などの情報がGoogleに送信されます。"}
+      </p>
+      <p>
+        {en
+          ? "This site does not include weather coordinates or article search terms in its analytics events. To disable measurement, block Google Analytics scripts in your browser or use Google’s opt-out add-on in a supported browser. You can also restrict or clear cookies in browser settings."
+          : "サイトから送る計測イベントには、天気表示用の緯度・経度や記事の検索語を含めません。計測を無効にするには、ブラウザでGoogle Analyticsのスクリプトをブロックするか、対応ブラウザでGoogleのオプトアウトアドオンを利用してください。Cookieの制限や削除はブラウザの設定で行えます。"}
+      </p>
+      <ul>
+        {[
+          [
+            "https://policies.google.com/privacy",
+            "Google プライバシーポリシー",
+            "Google Privacy Policy",
+          ],
+          [
+            "https://policies.google.com/technologies/partner-sites",
+            "Googleによる情報の取り扱い",
+            "How Google uses information from partner sites",
+          ],
+          [
+            "https://tools.google.com/dlpage/gaoptout",
+            "Google Analyticsのオプトアウト",
+            "Google Analytics opt-out add-on",
+          ],
+        ].map(([url, ja, english]) => (
+          <li key={url}>
+            <a href={url + "?hl=" + (en ? "en" : "ja")}>{en ? english : ja}</a>
+          </li>
+        ))}
+      </ul>
       <h2>{en ? "Display preferences" : "表示設定の保存"}</h2>
       <p>
         {en

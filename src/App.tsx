@@ -1,3 +1,4 @@
+import { navigation, track, view } from "./analytics";
 import Privacy from "./pages/Privacy";
 import Lost from "./pages/Lost";
 import Todo from "./pages/Todo";
@@ -29,6 +30,7 @@ function Links() {
     <div className={s.links}>
       {Object.entries(contactLinks).map(([label, url]) => (
         <a
+          onClick={() => track("social_link_click", { social_network: label })}
           key={label}
           href={url}
           aria-label={label}
@@ -45,17 +47,25 @@ function Links() {
 function Role({ paused }: { paused: boolean }) {
   const { roles } = useLanguage();
   const [i, set] = useState(0);
+  const rotated = useRef(false);
   useEffect(() => {
     if (paused) return;
     const timer = setInterval(() => {
-      if (!document.hidden && scrollY < innerHeight)
+      if (!document.hidden && scrollY < innerHeight) {
+        rotated.current = true;
         set((i) => (i + 1) % roles.length);
+      }
     }, 4000);
     return () => clearInterval(timer);
   }, [paused]);
   return (
     <div className={s.role}>
-      <span key={i}>{roles[i]}</span>
+      <span
+        key={i}
+        style={!rotated.current || paused ? { animation: "none" } : undefined}
+      >
+        {roles[i]}
+      </span>
     </div>
   );
 }
@@ -138,6 +148,11 @@ function Site({ changeLanguage }: { changeLanguage: () => void }) {
   const { pathname } = useLocation();
   const [menu, toggle] = useState(false),
     [paused, pause] = useState(media.matches || localStorage.motion === "off");
+  const menuButton = useRef<HTMLButtonElement>(null);
+  useLayoutEffect(() => {
+    if (menu)
+      document.querySelector<HTMLAnchorElement>("header nav a")?.focus();
+  }, [menu]);
   const path = pathname.toLowerCase().replace(/\/+$/, "");
   const page =
     path === "/privacy"
@@ -151,7 +166,19 @@ function Site({ changeLanguage }: { changeLanguage: () => void }) {
     return () => media.removeEventListener("change", change);
   }, []);
   useLayoutEffect(() => {
-    document.title = label(page) + " | " + name;
+    const title = label(page);
+    document.title = title + " | " + name;
+    const description = document.querySelector('meta[name="description"]');
+    if (description)
+      description.setAttribute(
+        "content",
+        title +
+          " · " +
+          (en
+            ? "KEITA’s portfolio of web development, cloud, security and technical writing."
+            : "KEITAのWeb開発、クラウド、セキュリティに関する経験と技術活動を紹介します。"),
+      );
+    view(page, title);
   }, [page, en]);
   useLayoutEffect(() => {
     window.scrollTo(0, 0);
@@ -215,12 +242,6 @@ function Site({ changeLanguage }: { changeLanguage: () => void }) {
               clearProps: "all",
             },
             0.25,
-          )
-          .from("h1", { opacity: 0, y: 12, duration: 0.6 }, 0.95)
-          .from(
-            [s.role, s.specialty, s.links].map((c) => "." + c).join(","),
-            { opacity: 0, duration: 0.6 },
-            1.3,
           );
       else
         gsap.from("main", {
@@ -249,7 +270,11 @@ function Site({ changeLanguage }: { changeLanguage: () => void }) {
     };
   }, [page, paused]);
   return (
-    <div className={paused ? s.paused : ""} onClickCapture={leavePrint}>
+    <div
+      data-page={page}
+      className={paused ? s.paused : ""}
+      onClickCapture={leavePrint}
+    >
       {!paused && <div ref={prints} className={s.prints} aria-hidden="true" />}
       <div className={s.plants} aria-hidden="true" />
       <div className={s.bg} aria-hidden>
@@ -260,16 +285,27 @@ function Site({ changeLanguage }: { changeLanguage: () => void }) {
       </div>
       <header
         onKeyDown={(e) => {
-          if (e.key === "Escape") toggle(false);
+          if (menu && e.key === "Escape") {
+            toggle(false);
+            menuButton.current?.focus();
+          }
         }}
       >
-        <Link to="/" aria-label={label("Home")} onClick={() => toggle(false)}>
+        <Link
+          to="/"
+          aria-label={label("Home")}
+          onClick={() => {
+            navigation("Home");
+            toggle(false);
+          }}
+        >
           {paw}
         </Link>
         <nav className={menu ? s.open : ""}>
           {pages.map((p, i) => (
             <NavLink
               onClick={() => {
+                navigation(p);
                 toggle(false);
                 window.scrollTo(0, 0);
               }}
@@ -285,7 +321,10 @@ function Site({ changeLanguage }: { changeLanguage: () => void }) {
             id="language"
             lang={en ? "ja" : "en"}
             aria-label={en ? "日本語に切り替え" : "Switch to English"}
-            onClick={changeLanguage}
+            onClick={() => {
+              track("language_change", { selected_language: en ? "ja" : "en" });
+              changeLanguage();
+            }}
           >
             {en ? "日本語" : "EN"}
           </button>
@@ -302,6 +341,7 @@ function Site({ changeLanguage }: { changeLanguage: () => void }) {
             }
             onClick={() => {
               root.dataset.theme = localStorage.theme = dark ? "light" : "dark";
+              track("theme_change", { theme: dark ? "light" : "dark" });
               setDark(!dark);
             }}
           >
@@ -309,6 +349,7 @@ function Site({ changeLanguage }: { changeLanguage: () => void }) {
           </button>
         </div>
         <button
+          ref={menuButton}
           className={s.menu}
           aria-label={en ? "Menu" : "メニュー"}
           aria-expanded={menu}
@@ -435,6 +476,9 @@ function Site({ changeLanguage }: { changeLanguage: () => void }) {
         }
         onClick={() => {
           localStorage.motion = paused ? "on" : "off";
+          track("animation_toggle", {
+            animation_state: paused ? "playing" : "paused",
+          });
           pause(!paused);
         }}
       >

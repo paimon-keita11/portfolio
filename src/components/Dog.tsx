@@ -1,3 +1,4 @@
+import { navigation } from "../analytics";
 import { useLanguage } from "../data/language";
 import { Link } from "react-router-dom";
 import { useState } from "react";
@@ -63,8 +64,9 @@ export function Dog({ index: i }: { index: number }) {
   };
   return (
     <Link
+      onClick={() => navigation(page, dog)}
       data-dog={dog}
-      aria-label={label(labels[i]) + " ｜ " + label(page)}
+      aria-label={label(page) + " ｜ " + label(labels[i])}
       className={s.dog}
       to={"/" + page.toLowerCase()}
     >
