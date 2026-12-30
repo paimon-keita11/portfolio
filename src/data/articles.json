@@ -1,0 +1,1855 @@
+[
+  {
+    "title": "IT用語まとめ　個人学習用②",
+    "url": "https://qiita.com/keitakei777/items/8ab82a90a93eaec8a734",
+    "date": "2026-12-27T23:37:52+09:00",
+    "likes": 0,
+    "tags": ["学習記録"]
+  },
+  {
+    "title": "IT用語まとめ　個人学習用①",
+    "url": "https://qiita.com/keitakei777/items/0dce44752741668f10be",
+    "date": "2026-12-27T10:01:57+09:00",
+    "likes": 0,
+    "tags": ["学習記録"]
+  },
+  {
+    "title": "AIがコードを書く時代、きれいなコードよりも正しく動くシステムに注目してみる",
+    "url": "https://qiita.com/keitakei777/items/8d27a474cf7bfafc32a5",
+    "date": "2026-12-25T23:34:51+09:00",
+    "likes": 0,
+    "tags": ["CodeRabbit", "AI", "コードレビュー"]
+  },
+  {
+    "title": "Qiita Advent Calendar 2026を完走して思うこと",
+    "url": "https://qiita.com/keitakei777/items/d0f762620e94755b3029",
+    "date": "2026-12-25T22:32:16+09:00",
+    "likes": 0,
+    "tags": ["感想文"]
+  },
+  {
+    "title": "今年の情報漏えいを見て、個人的に思うこと",
+    "url": "https://qiita.com/keitakei777/items/95427d5f4c748f54c2eb",
+    "date": "2026-12-24T22:56:58+09:00",
+    "likes": 0,
+    "tags": ["個人的なメモ", "情報漏洩"]
+  },
+  {
+    "title": "掲示板から学ぶ運用セキュリティ ― SIEM・SOAR・ログ管理からインシデント対応まで",
+    "url": "https://qiita.com/keitakei777/items/ecbc4bd1fb4094e072d7",
+    "date": "2026-12-23T23:32:41+09:00",
+    "likes": 0,
+    "tags": ["SIEM", "SOAR", "ログ管理", "インシデント対応"]
+  },
+  {
+    "title": "掲示板からネットワーク技術とセキュリティを紐解いていく",
+    "url": "https://qiita.com/keitakei777/items/da7bac884776b3606139",
+    "date": "2026-12-22T22:45:25+09:00",
+    "likes": 0,
+    "tags": ["vlan", "Network", "Secrity"]
+  },
+  {
+    "title": "Red Hatの無料研修を参考に、AWS上でRHELを触ってみた",
+    "url": "https://qiita.com/keitakei777/items/e48fb7c025db7789c7bb",
+    "date": "2026-12-22T21:37:24+09:00",
+    "likes": 2,
+    "tags": ["redhat", "AWS", "RHEL", "Linux"]
+  },
+  {
+    "title": "掲示板からクライアントセキュリティを紐解いていく",
+    "url": "https://qiita.com/keitakei777/items/e8bac000bdeb4bad8824",
+    "date": "2026-12-22T00:12:30+09:00",
+    "likes": 0,
+    "tags": ["クライアントセキュリティ", "掲示板", "ディスク暗号化"]
+  },
+  {
+    "title": "掲示板からメールセキュリティを紐解く",
+    "url": "https://qiita.com/keitakei777/items/713ba2b35a9476b5b8c7",
+    "date": "2026-12-21T00:36:28+09:00",
+    "likes": 0,
+    "tags": ["メールセキュリティ", "spf", "DKIM", "DMARC"]
+  },
+  {
+    "title": "掲示板からDNSサーバ攻撃を紐解く",
+    "url": "https://qiita.com/keitakei777/items/8f740851a76a7e5dbcf7",
+    "date": "2026-12-20T01:23:37+09:00",
+    "likes": 1,
+    "tags": ["dns", "DNSSEC", "DNSキャッシュ", "Security"]
+  },
+  {
+    "title": "掲示板から同一オリジンポリシーとCORS",
+    "url": "https://qiita.com/keitakei777/items/f05b255f07ace875de75",
+    "date": "2026-12-18T00:40:27+09:00",
+    "likes": 0,
+    "tags": ["同一オリジンポリシー", "CORS"]
+  },
+  {
+    "title": "掲示板からCookieとセッション管理を紐解く",
+    "url": "https://qiita.com/keitakei777/items/c7ef7e60a4f46b6701b5",
+    "date": "2026-12-17T00:02:04+09:00",
+    "likes": 0,
+    "tags": ["cookie", "セッション"]
+  },
+  {
+    "title": "AI時代、後輩エンジニアに何を教えたらいいんだろう",
+    "url": "https://qiita.com/keitakei777/items/a2b221872ce0d765d59c",
+    "date": "2026-12-16T23:40:29+09:00",
+    "likes": 1,
+    "tags": ["AI", "教育", "エンジニア", "教え方", "バイブコーディング"]
+  },
+  {
+    "title": "掲示板からHTTPメソッド・ヘッダ・ステータスコードの通信の仕組みを紐解く",
+    "url": "https://qiita.com/keitakei777/items/032480969e8d821b1ea0",
+    "date": "2026-12-16T23:24:16+09:00",
+    "likes": 0,
+    "tags": ["HTTP", "ステータスコード"]
+  },
+  {
+    "title": "掲示板からプロキシサーバとIAPを紐解いていく",
+    "url": "https://qiita.com/keitakei777/items/6444f0a16cdc1c958dbc",
+    "date": "2026-12-16T00:17:21+09:00",
+    "likes": 1,
+    "tags": ["プロキシサーバー", "IAP", "Security"]
+  },
+  {
+    "title": "人力ということでちょっと本音を書いていこうかと",
+    "url": "https://qiita.com/keitakei777/items/fbd30896871aa22247dd",
+    "date": "2026-12-15T01:02:17+09:00",
+    "likes": 5,
+    "tags": ["人が書きました", "手書き", "人力", "リスキル", "学びなおし"]
+  },
+  {
+    "title": "AIの学習データ生成からファインチューニングまでできる「Adaption」を調べてみた",
+    "url": "https://qiita.com/keitakei777/items/1f103c1ab39ac88f18cf",
+    "date": "2026-12-15T00:59:14+09:00",
+    "likes": 0,
+    "tags": ["Adaption", "AI", "ファインチューニング"]
+  },
+  {
+    "title": "OSSのコントリビュータになれました",
+    "url": "https://qiita.com/keitakei777/items/3ea886ce6651732f6ca0",
+    "date": "2026-12-13T21:28:36+09:00",
+    "likes": 1,
+    "tags": ["OSS", "コントリビュート", "GitHub", "issue", "pullrequest"]
+  },
+  {
+    "title": "S3とCloudFrontで公開したLPにAWS WAFを導入し、HTTP応答の変化を確認してみた",
+    "url": "https://qiita.com/keitakei777/items/42a47a775a88f6fd25c7",
+    "date": "2026-12-12T21:47:08+09:00",
+    "likes": 2,
+    "tags": ["AWS", "AWSWAF", "CloudFront", "S3", "静的サイト"]
+  },
+  {
+    "title": "掲示板からEPP・EDR・サーバの要塞化を紐解いていく",
+    "url": "https://qiita.com/keitakei777/items/8aef482a1cc7b5ceb309",
+    "date": "2026-12-12T16:02:18+09:00",
+    "likes": 0,
+    "tags": ["E++", "EDR", "サーバー", "要塞ホスト", "Security"]
+  },
+  {
+    "title": "苦労して修正したバッチ、実は本番で動いていなかった話",
+    "url": "https://qiita.com/keitakei777/items/ebd9d31b192147acfbe9",
+    "date": "2026-12-12T12:33:04+09:00",
+    "likes": 0,
+    "tags": ["技術的負債", "レガシーシステム", "モダナイゼーション", "MESCIUS"]
+  },
+  {
+    "title": "掲示板を想定してファイアウォールの種類とフォールスポジティブについて整理する",
+    "url": "https://qiita.com/keitakei777/items/6fbc70571ad262b499bd",
+    "date": "2026-12-11T00:16:37+09:00",
+    "likes": 0,
+    "tags": ["Firewall", "フォルスポジティブ", "Security"]
+  },
+  {
+    "title": "microCMS × Next.jsでCTFの問題・WriteUp管理システムを作ってみた",
+    "url": "https://qiita.com/keitakei777/items/b4962a975acda674c284",
+    "date": "2026-12-11T00:08:05+09:00",
+    "likes": 2,
+    "tags": ["microCMS", "CTF", "Next.js", "システム開発", "チャレンジ"]
+  },
+  {
+    "title": "L3m0n CTF 2026 (Quals)に参加しました",
+    "url": "https://qiita.com/keitakei777/items/d7f3770e79fb4a03c878",
+    "date": "2026-12-10T00:20:56+09:00",
+    "likes": 0,
+    "tags": ["CTF", "海外"]
+  },
+  {
+    "title": "Udemyの模擬試験を活用してAWS SAA・DVAの2資格に合格した話",
+    "url": "https://qiita.com/keitakei777/items/fc22617c1b9fc61db5b6",
+    "date": "2026-12-10T00:00:02+09:00",
+    "likes": 0,
+    "tags": ["Udemy", "資格", "AWS", "SAA-C03", "DVA-C02"]
+  },
+  {
+    "title": "ブラウザから掲示板への接続からPKIの仕組みを整理する",
+    "url": "https://qiita.com/keitakei777/items/b08ccf0c7103e729c625",
+    "date": "2026-12-09T01:06:40+09:00",
+    "likes": 0,
+    "tags": ["pki", "FQDN", "CSR", "CPS", "OSCP"]
+  },
+  {
+    "title": "掲示板にたとえて認証まわりの7つの用語を整理する",
+    "url": "https://qiita.com/keitakei777/items/08de50b751b6a8a10556",
+    "date": "2026-12-09T00:40:03+09:00",
+    "likes": 0,
+    "tags": ["認証", "認可", "FIDO2", "OIDC", "JWT"]
+  },
+  {
+    "title": "New Relicを使ってアプリのログを可視化する",
+    "url": "https://qiita.com/keitakei777/items/608a77a0b8553fc018d5",
+    "date": "2026-12-09T00:00:53+09:00",
+    "likes": 4,
+    "tags": ["observability", "NewRelic", "初心者", "ログ", "可視化"]
+  },
+  {
+    "title": "複雑なバッチ開発で仕様をテストケース先にレビューしたらコードレビューがするっと通った話",
+    "url": "https://qiita.com/keitakei777/items/c9f1d6f0c9c86be2b321",
+    "date": "2026-12-08T20:51:03+09:00",
+    "likes": 1,
+    "tags": ["tips", "開発", "プロセス"]
+  },
+  {
+    "title": "電車遅延で、妄想する力がちょっと育った気がする",
+    "url": "https://qiita.com/keitakei777/items/bd08cbeaf58a97969042",
+    "date": "2026-12-08T00:05:39+09:00",
+    "likes": 0,
+    "tags": ["雑談", "遅延", "考える力", "妄想"]
+  },
+  {
+    "title": "AWS認定を3つ取得した今年、ようやく分かったSQSとSNSの使いどころ",
+    "url": "https://qiita.com/keitakei777/items/f32c4dbcbf1c549da096",
+    "date": "2026-12-07T21:48:05+09:00",
+    "likes": 0,
+    "tags": ["AWS"]
+  },
+  {
+    "title": "個人開発の掲示板に、初めてGitHub Actionsを導入してみた",
+    "url": "https://qiita.com/keitakei777/items/de4bbc9fbdc183dba2ae",
+    "date": "2026-12-06T11:48:02+09:00",
+    "likes": 1,
+    "tags": ["GitHubActions", "GitHub", "issue", "CICD", "個人開発"]
+  },
+  {
+    "title": "AI時代だからこそ、Qiitaにアウトプットする意味があると思う",
+    "url": "https://qiita.com/keitakei777/items/d09eebd08264bc72547d",
+    "date": "2026-12-06T00:28:37+09:00",
+    "likes": 31,
+    "tags": ["初心者", "初心者エンジニア", "ブログ", "学習", "アウトプット"]
+  },
+  {
+    "title": "Kong Gatewayとは？ OSSのAPI GatewayをDockerで動かしてみた",
+    "url": "https://qiita.com/keitakei777/items/bd1845aec372145f67b9",
+    "date": "2026-12-05T00:09:06+09:00",
+    "likes": 1,
+    "tags": [
+      "AdventCalendar2026",
+      "KongGateway",
+      "Kong",
+      "Docker",
+      "一人アドベントカレンダー"
+    ]
+  },
+  {
+    "title": "RedReaper Qualification 2026に参加しました",
+    "url": "https://qiita.com/keitakei777/items/e3aab16f117155a3ff54",
+    "date": "2026-12-04T00:04:25+09:00",
+    "likes": 0,
+    "tags": [
+      "AdventCalender2026",
+      "ひとりアドベントカレンダー",
+      "CTF",
+      "Secrity"
+    ]
+  },
+  {
+    "title": "InIt CTF 2026　WriteUP②",
+    "url": "https://qiita.com/keitakei777/items/e469303b0fd92a11cccd",
+    "date": "2026-12-03T00:06:58+09:00",
+    "likes": 0,
+    "tags": [
+      "CTF",
+      "Secrity",
+      "AdventCalender2026",
+      "ひとりアドベントカレンダー",
+      "crypto"
+    ]
+  },
+  {
+    "title": "AWSを学ぶ前と後で、開発に対する考え方が変わった話",
+    "url": "https://qiita.com/keitakei777/items/e911db7c3e292ef9da4c",
+    "date": "2026-12-03T00:03:55+09:00",
+    "likes": 1,
+    "tags": ["AWS", "AdventCalendar2026", "Qiita15th", "振り返り", "歴史"]
+  },
+  {
+    "title": "InIt CTF 2026　WriteUP①",
+    "url": "https://qiita.com/keitakei777/items/e94e07fec2dd3ec40f62",
+    "date": "2026-12-02T00:22:23+09:00",
+    "likes": 0,
+    "tags": [
+      "CTF",
+      "Secrity",
+      "AdventCalender2026",
+      "ひとりアドベントカレンダー",
+      "crypto"
+    ]
+  },
+  {
+    "title": "InIt CTF 2026に参加しました",
+    "url": "https://qiita.com/keitakei777/items/d4fe3c8a1f67624b5520",
+    "date": "2026-12-01T12:04:29+09:00",
+    "likes": 0,
+    "tags": [
+      "AdventCalender2026",
+      "ひとりアドベントカレンダー",
+      "CTF",
+      "Secrity"
+    ]
+  },
+  {
+    "title": "AWS Certified Developer – Associate（DVA-C02）合格体験記｜勉強期間1か月",
+    "url": "https://qiita.com/keitakei777/items/df509559d1e7c1f9f1e2",
+    "date": "2026-11-23T20:46:47+09:00",
+    "likes": 0,
+    "tags": ["AWS認定試験", "AWS", "DVA", "合格記", "資格"]
+  },
+  {
+    "title": "RDS Proxy・ElastiCacheについてDVA対策としてまとめてみる",
+    "url": "https://qiita.com/keitakei777/items/6aa741487de024db46c6",
+    "date": "2026-10-12T00:48:11+09:00",
+    "likes": 0,
+    "tags": ["学習記録", "試験勉強", "AWS認定試験", "AWS", "DVA-C02"]
+  },
+  {
+    "title": "ECS・ECR・FargateについてDVA対策としてまとめてみる",
+    "url": "https://qiita.com/keitakei777/items/d3d8aa3b9b9e3ea6e55e",
+    "date": "2026-10-12T00:12:20+09:00",
+    "likes": 0,
+    "tags": ["学習記録", "試験勉強", "AWS認定試験", "AWS", "DVA-C02"]
+  },
+  {
+    "title": "CodePipeline・CodeBuild・CodeDeploy・Elastic BeanstalkについてDVA対策としてまとめてみる",
+    "url": "https://qiita.com/keitakei777/items/820c7823d01300c35a11",
+    "date": "2026-10-10T14:02:53+09:00",
+    "likes": 0,
+    "tags": ["学習記録", "試験勉強", "AWS認定試験", "AWS", "DVA-C02"]
+  },
+  {
+    "title": "SAM・CloudFormation・CDKについてDVA対策としてまとめてみる",
+    "url": "https://qiita.com/keitakei777/items/1937b10026ea122be2ae",
+    "date": "2026-10-10T12:51:04+09:00",
+    "likes": 0,
+    "tags": ["学習記録", "試験勉強", "AWS認定試験", "AWS", "DVA-C02"]
+  },
+  {
+    "title": "KMS・Secrets Manager・Parameter Store・AppConfigについてDVA対策としてまとめてみる",
+    "url": "https://qiita.com/keitakei777/items/3f507bd84bf277c9b8c6",
+    "date": "2026-10-10T12:13:06+09:00",
+    "likes": 0,
+    "tags": ["学習記録", "試験勉強", "AWS認定試験", "AWS", "DVA-C02"]
+  },
+  {
+    "title": "IAM・STS・CognitoについてDVA対策としてまとめてみる",
+    "url": "https://qiita.com/keitakei777/items/45e3dc2ab4ab0c4bdab4",
+    "date": "2026-10-07T00:23:56+09:00",
+    "likes": 0,
+    "tags": ["学習記録", "試験勉強", "AWS認定試験", "AWS", "DVA-C02"]
+  },
+  {
+    "title": "S3 × CloudFront についてDVA対策としてまとめてみる",
+    "url": "https://qiita.com/keitakei777/items/9e41c93cd7c3c352fc60",
+    "date": "2026-10-06T22:30:12+09:00",
+    "likes": 0,
+    "tags": ["学習記録", "試験勉強", "AWS認定試験", "AWS", "DVA-C02"]
+  },
+  {
+    "title": " API Gateway × Serverless設計パターンについてDVA対策としてまとめてみる",
+    "url": "https://qiita.com/keitakei777/items/02dcc48cd62006a2a402",
+    "date": "2026-10-05T23:56:37+09:00",
+    "likes": 0,
+    "tags": ["学習記録", "試験勉強", "AWS認定試験", "AWS", "DVA-C02"]
+  },
+  {
+    "title": "DynamoDBの機能と設計パターンについてDVA対策としてまとめてみる",
+    "url": "https://qiita.com/keitakei777/items/bc3f7619ccd2a4fa5090",
+    "date": "2026-10-05T00:14:52+09:00",
+    "likes": 0,
+    "tags": ["学習記録", "試験勉強", "AWS認定試験", "AWS", "DVA-C02"]
+  },
+  {
+    "title": " Lambdaの機能と設計パターンについてDVA対策としてまとめてみる",
+    "url": "https://qiita.com/keitakei777/items/97c7440aed3cf7fc88d4",
+    "date": "2026-10-04T23:16:12+09:00",
+    "likes": 0,
+    "tags": ["学習記録", "試験勉強", "AWS認定試験", "AWS", "DVA-C02"]
+  },
+  {
+    "title": "【AWS/DVA学習】AWS CodePipeline と AWS CodeBuild を組み合わせた CI/CD パイプラインを試してみた",
+    "url": "https://qiita.com/keitakei777/items/923f46843efb63ef2225",
+    "date": "2026-09-24T23:48:49+09:00",
+    "likes": 0,
+    "tags": ["AWS", "DVA", "CodeBuild", "CodePipeline", "CICD"]
+  },
+  {
+    "title": "【AWS/DVA学習】S3 Presigned URL（事前署名付き URL）× Lambda で実現するセキュアなダイレクトファイルアップロード",
+    "url": "https://qiita.com/keitakei777/items/b5d7edde3029bac245dd",
+    "date": "2026-09-24T23:05:49+09:00",
+    "likes": 0,
+    "tags": ["AWS", "DVA", "S3", "lambda", "presigned-url"]
+  },
+  {
+    "title": "【AWS/DVA学習】AWS AppConfig × Lambda Layer で実現するコード再デプロイ不要の動的機能フラグ管理",
+    "url": "https://qiita.com/keitakei777/items/4135e66251fdf2a2095d",
+    "date": "2026-09-24T22:40:55+09:00",
+    "likes": 0,
+    "tags": ["AWS", "DVA", "AppConfig", "Lambda-Layers"]
+  },
+  {
+    "title": "【AWS/DVA学習】Secrets Manager による機密情報管理を試してみる",
+    "url": "https://qiita.com/keitakei777/items/1b49fe3af47c74e5a740",
+    "date": "2026-09-24T21:53:06+09:00",
+    "likes": 0,
+    "tags": ["AWS", "DVA", "SecretsManager", "key", "Secrity"]
+  },
+  {
+    "title": "【AWS/DVA学習】Systems Managerのパラメータストアで機密情報・APIキーの安全な管理を試してみる",
+    "url": "https://qiita.com/keitakei777/items/a188e05a7c248afa1103",
+    "date": "2026-09-23T23:15:53+09:00",
+    "likes": 0,
+    "tags": ["AWS", "DVA", "SystemsManager", "パラメータストア", "Secrity"]
+  },
+  {
+    "title": "AWS Certified Developer – Associate（DVA-C02）学習ログ",
+    "url": "https://qiita.com/keitakei777/items/f1124911e24eee25fab6",
+    "date": "2026-09-23T17:16:50+09:00",
+    "likes": 0,
+    "tags": ["AWS", "開発", "アソシエイト", "AWS認定試験", "DVA-C02"]
+  },
+  {
+    "title": "【AWS/DVA学習】注文処理APIをDVAの学習で作成してみる（④SQS & Step Functions オーケストレーション編）",
+    "url": "https://qiita.com/keitakei777/items/f6d6836151a19091299f",
+    "date": "2026-09-23T17:09:50+09:00",
+    "likes": 0,
+    "tags": ["DVA", "AWS", "stepfunctions", "sqs", "DLQ"]
+  },
+  {
+    "title": "【AWS/DVA学習】注文処理APIをDVAの学習で作成してみる（③DynamoDB & Streams & EventBridge Pipe編）",
+    "url": "https://qiita.com/keitakei777/items/82f3dc638a119e401515",
+    "date": "2026-09-23T16:01:38+09:00",
+    "likes": 0,
+    "tags": ["AWS", "DVA", "DynamoDBStream", "DynamoDB", "EventBridge"]
+  },
+  {
+    "title": "【AWS/DVA学習】注文処理APIをDVAの学習で作成してみる（②API Gateway × Amazon Cognito Authorizer）",
+    "url": "https://qiita.com/keitakei777/items/a0b9de3d11541f240e58",
+    "date": "2026-09-22T15:54:00+09:00",
+    "likes": 0,
+    "tags": ["DVA", "AWS", "API", "cognito", "Authorization"]
+  },
+  {
+    "title": "【AWS/DVA学習】注文処理APIをDVAの学習で作成してみる（①DynamoDB連携とLambdaの作成）",
+    "url": "https://qiita.com/keitakei777/items/65b9f14c615e2353abe2",
+    "date": "2026-09-21T21:52:53+09:00",
+    "likes": 1,
+    "tags": ["AWS", "DynamoDB", "lambda", "Hands-on", "DVA"]
+  },
+  {
+    "title": "【情報セキュリティマネジメント 合格体験記】650点で合格した話",
+    "url": "https://qiita.com/keitakei777/items/e0c4c4245ffa2058b240",
+    "date": "2026-09-20T14:11:31+09:00",
+    "likes": 0,
+    "tags": ["情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【合格済み】情報セキュリティマネジメント",
+    "url": "https://qiita.com/keitakei777/items/339ae83d5a5083a6754b",
+    "date": "2026-09-19T20:04:34+09:00",
+    "likes": 0,
+    "tags": [
+      "情報セキュリティマネジメント試験",
+      "学習記録",
+      "まとめ",
+      "Security",
+      "資格勉強"
+    ]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑱】サービスマネジメント・システム戦略の基礎知識",
+    "url": "https://qiita.com/keitakei777/items/a50bb6d153c932510947",
+    "date": "2026-08-12T12:24:02+09:00",
+    "likes": 0,
+    "tags": ["情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑰】プロジェクトマネジメントの基礎知識",
+    "url": "https://qiita.com/keitakei777/items/c32b068a946ba47eda92",
+    "date": "2026-08-12T11:36:03+09:00",
+    "likes": 0,
+    "tags": ["情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑯】ネットワークの基礎知識",
+    "url": "https://qiita.com/keitakei777/items/dd0409a8f89ce3beae47",
+    "date": "2026-08-12T11:33:56+09:00",
+    "likes": 0,
+    "tags": ["情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑮】データベースの基礎知識",
+    "url": "https://qiita.com/keitakei777/items/142f3e8f86cc4e6ac69f",
+    "date": "2026-08-12T11:31:58+09:00",
+    "likes": 0,
+    "tags": ["情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑭】システムの構成・評価指標",
+    "url": "https://qiita.com/keitakei777/items/b02f7d3878b682895d9e",
+    "date": "2026-08-11T11:25:31+09:00",
+    "likes": 0,
+    "tags": ["情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑬】IT法規基礎",
+    "url": "https://qiita.com/keitakei777/items/ab7b8baa224a684feb45",
+    "date": "2026-08-11T11:23:32+09:00",
+    "likes": 0,
+    "tags": ["情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑫】セキュリティ実装（セキュアプロトコル・認証・ネットワーク・DB・Webアプリ対策）",
+    "url": "https://qiita.com/keitakei777/items/be502368ddd4463177a3",
+    "date": "2026-08-08T09:21:19+09:00",
+    "likes": 0,
+    "tags": ["Secrity", "情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑪】人的・技術的・物理的セキュリティ対策",
+    "url": "https://qiita.com/keitakei777/items/8ea44e8c3cc29c8521c0",
+    "date": "2026-08-07T12:25:06+09:00",
+    "likes": 0,
+    "tags": ["Secrity", "情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑩】ISMSからSOC・NISC・PCI DSS等のセキュリティ運用体制",
+    "url": "https://qiita.com/keitakei777/items/7f0e8afe131983294920",
+    "date": "2026-08-07T12:22:58+09:00",
+    "likes": 0,
+    "tags": ["Security", "情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑨】事業継続計画（BCP）とセキュリティ諸規程",
+    "url": "https://qiita.com/keitakei777/items/9044d36f052edbd3be78",
+    "date": "2026-08-07T12:19:53+09:00",
+    "likes": 0,
+    "tags": ["Security", "情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑧】リスクアセスメントとリスク対応",
+    "url": "https://qiita.com/keitakei777/items/eea0080e6b9c4525ef7c",
+    "date": "2026-08-05T22:30:38+09:00",
+    "likes": 0,
+    "tags": ["Security", "情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑦】組織を守る情報セキュリティ管理",
+    "url": "https://qiita.com/keitakei777/items/1490b9621d99f8cc2f57",
+    "date": "2026-08-05T22:29:35+09:00",
+    "likes": 0,
+    "tags": ["Security", "情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑥】PKI（公開鍵基盤）の仕組み",
+    "url": "https://qiita.com/keitakei777/items/c3df697a011455faac93",
+    "date": "2026-08-05T22:28:51+09:00",
+    "likes": 0,
+    "tags": ["Security", "情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎⑤】暗号・認証技術",
+    "url": "https://qiita.com/keitakei777/items/2ebce0eba86ecf23f4b9",
+    "date": "2026-08-05T22:28:06+09:00",
+    "likes": 0,
+    "tags": ["Security", "情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎④】暗号技術の基本",
+    "url": "https://qiita.com/keitakei777/items/f0eace2039d972080508",
+    "date": "2026-08-04T22:01:55+09:00",
+    "likes": 0,
+    "tags": ["Security", "情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎③】サイバー攻撃手法",
+    "url": "https://qiita.com/keitakei777/items/5bc797a51747a2367d1c",
+    "date": "2026-08-04T21:41:07+09:00",
+    "likes": 0,
+    "tags": [
+      "Security",
+      "セキュリティマネジメント",
+      "情報セキュリティマネジメント試験"
+    ]
+  },
+  {
+    "title": "【情報セキュリティ基礎②】脅威・脆弱性・サイバー攻撃のメカニズム",
+    "url": "https://qiita.com/keitakei777/items/b29f4195eb9ea150f025",
+    "date": "2026-08-04T21:14:56+09:00",
+    "likes": 0,
+    "tags": ["Security", "情報セキュリティマネジメント試験"]
+  },
+  {
+    "title": "【情報セキュリティ基礎①】CIAからセキュリティバイデザインまで！",
+    "url": "https://qiita.com/keitakei777/items/46cfbe968a02afeb795b",
+    "date": "2026-08-04T21:06:25+09:00",
+    "likes": 0,
+    "tags": ["Security", "セキュリティマネジメント"]
+  },
+  {
+    "title": "AWS Certified Solutions Architect – Associate（SAA-C03）に合格しました！",
+    "url": "https://qiita.com/keitakei777/items/b9f37ea3ea70605ba6fe",
+    "date": "2026-07-12T16:26:20+09:00",
+    "likes": 0,
+    "tags": ["AWS", "Cloud", "AWS認定試験", "合格体験記", "SAA-C03"]
+  },
+  {
+    "title": "AWSの暗号化・鍵管理サービスまとめ",
+    "url": "https://qiita.com/keitakei777/items/ee34ec3e245bd5dd0968",
+    "date": "2026-07-05T15:16:30+09:00",
+    "likes": 0,
+    "tags": ["AWS", "key", "暗号化"]
+  },
+  {
+    "title": "Lambda@Edgeについて調べてみた",
+    "url": "https://qiita.com/keitakei777/items/0934d229bfb91b03f23b",
+    "date": "2026-07-05T13:51:30+09:00",
+    "likes": 0,
+    "tags": ["AWS", "Lambda@Edge"]
+  },
+  {
+    "title": "Amazon API Gatewayについて",
+    "url": "https://qiita.com/keitakei777/items/675311d4246cb21d05a3",
+    "date": "2026-07-05T13:31:46+09:00",
+    "likes": 0,
+    "tags": ["AWS", "APIGateway"]
+  },
+  {
+    "title": "IRSA（IAM Roles for Service Accounts）について調べてみた",
+    "url": "https://qiita.com/keitakei777/items/6a1f0df7ef9160214caa",
+    "date": "2026-07-05T11:58:20+09:00",
+    "likes": 0,
+    "tags": ["AWS", "IRSA"]
+  },
+  {
+    "title": "IAM パーミッションバウンダリについて調べてみる",
+    "url": "https://qiita.com/keitakei777/items/a31c2752fa8257780bfc",
+    "date": "2026-07-04T23:35:20+09:00",
+    "likes": 0,
+    "tags": ["AWS", "IAM", "パーミッションバウンダリ"]
+  },
+  {
+    "title": "Amazon MQについて調べてみた",
+    "url": "https://qiita.com/keitakei777/items/383acb5c1f58c305de87",
+    "date": "2026-07-04T21:55:02+09:00",
+    "likes": 0,
+    "tags": ["AWS", "AmazonMQ"]
+  },
+  {
+    "title": "Amazon EBS ボリュームタイプまとめ",
+    "url": "https://qiita.com/keitakei777/items/8cf0a2dcd4eabd71a265",
+    "date": "2026-07-04T20:51:04+09:00",
+    "likes": 0,
+    "tags": ["AWS", "ebs"]
+  },
+  {
+    "title": "サーバントリーダーシップとは？コマンド・アンド・コントロールとの違いをまとめてみた",
+    "url": "https://qiita.com/keitakei777/items/73f66c91bcc928563977",
+    "date": "2026-07-01T22:51:06+09:00",
+    "likes": 0,
+    "tags": ["マネジメント", "サーバントリーダー", "コマンドアンドコントロール"]
+  },
+  {
+    "title": "受託、自社開発、SES経験の感想文",
+    "url": "https://qiita.com/keitakei777/items/11912e59b1f1904f613d",
+    "date": "2026-06-30T23:09:58+09:00",
+    "likes": 0,
+    "tags": ["キャリア"]
+  },
+  {
+    "title": "AWS App2Containerについて簡単にまとめる",
+    "url": "https://qiita.com/keitakei777/items/c93aba65d8cabfc52c22",
+    "date": "2026-06-28T21:45:15+09:00",
+    "likes": 0,
+    "tags": ["AWS"]
+  },
+  {
+    "title": "NAT Gateway・Gateway Endpoint・Interface Endpointの違いを完結にまとめる",
+    "url": "https://qiita.com/keitakei777/items/6df498a16049ed96d23a",
+    "date": "2026-06-28T17:16:17+09:00",
+    "likes": 0,
+    "tags": ["AWS"]
+  },
+  {
+    "title": "複数AWSアカウントをまとめて安全に管理するサービスのAWS Control Towerを調べてみた",
+    "url": "https://qiita.com/keitakei777/items/5dd28974639491dbe4c5",
+    "date": "2026-06-28T15:54:03+09:00",
+    "likes": 0,
+    "tags": ["AWS"]
+  },
+  {
+    "title": "TCP/UDP通信を高速化するグローバルネットワークサービスのAWS Global Acceleratorを調べてみた",
+    "url": "https://qiita.com/keitakei777/items/a9043a14534f45d9db05",
+    "date": "2026-06-27T23:42:45+09:00",
+    "likes": 0,
+    "tags": ["AWS"]
+  },
+  {
+    "title": "Amazon S3 Access Point でバケットポリシー肥大化問題を解決する",
+    "url": "https://qiita.com/keitakei777/items/2db7fa6080fdbfed285c",
+    "date": "2026-06-24T23:50:44+09:00",
+    "likes": 0,
+    "tags": ["AWS", "S3"]
+  },
+  {
+    "title": "AWS Storage Gatewayについての学習ログ",
+    "url": "https://qiita.com/keitakei777/items/9022e330b49bf695391f",
+    "date": "2026-06-23T23:50:24+09:00",
+    "likes": 0,
+    "tags": ["AWS", "学習", "storagegateway"]
+  },
+  {
+    "title": "AWS Configは「変更監視ツール」だけでないの？っていう学習ログ",
+    "url": "https://qiita.com/keitakei777/items/5933b5af05affd51318c",
+    "date": "2026-06-23T23:09:02+09:00",
+    "likes": 0,
+    "tags": ["AWS", "学習", "awsconfig"]
+  },
+  {
+    "title": "ビジネス指標をまとめてみた",
+    "url": "https://qiita.com/keitakei777/items/99734cf0416dc3d12054",
+    "date": "2026-06-20T02:34:32+09:00",
+    "likes": 1,
+    "tags": ["ビジネス"]
+  },
+  {
+    "title": "AIを活用するようになって変わった学習スタイル",
+    "url": "https://qiita.com/keitakei777/items/da185d9248c7bcb70e0d",
+    "date": "2026-06-10T00:12:33+09:00",
+    "likes": 0,
+    "tags": ["AI"]
+  },
+  {
+    "title": "はじめての記事投稿 ～AIって結構嘘つくよねって話～",
+    "url": "https://qiita.com/keitakei777/items/bafba3bf6d82e69ea853",
+    "date": "2026-06-09T00:23:52+09:00",
+    "likes": 0,
+    "tags": ["AI", "QiitaTechFesta2026"]
+  },
+  {
+    "title": "MySQLについてこの一年間で新しく知ったこと ～ CSVを高速に取り込めるLOAD DATA INFILE～",
+    "url": "https://qiita.com/keitakei777/items/766e7ad57828608cc6f5",
+    "date": "2026-06-08T23:55:58+09:00",
+    "likes": 2,
+    "tags": ["SQL", "QiitaTechFesta2026"]
+  },
+  {
+    "title": "【合格済み】AWS Certified Solutions Architect – Associate（SAA-C03）学習ログ",
+    "url": "https://qiita.com/keitakei777/items/5ad18714b535a776daf7",
+    "date": "2026-05-04T21:05:19+09:00",
+    "likes": 0,
+    "tags": ["AWS", "アーキテクト", "アソシエイト", "AWS認定試験", "SAA-C03"]
+  },
+  {
+    "title": "資格挑戦記事まとめ",
+    "url": "https://qiita.com/keitakei777/items/bcb86fdbbf10d14a528f",
+    "date": "2026-05-04T20:59:56+09:00",
+    "likes": 0,
+    "tags": ["Security", "Cloud", "インフラ", "プログラム", "資格"]
+  },
+  {
+    "title": "質問するときはスクショも貼ろうという話（新人プログラマ向け）",
+    "url": "https://qiita.com/keitakei777/items/b5059794a9848ee4c2b0",
+    "date": "2026-05-04T20:26:25+09:00",
+    "likes": 1,
+    "tags": ["新人プログラマ応援", "質問力"]
+  },
+  {
+    "title": "S3 オブジェクトロックについて",
+    "url": "https://qiita.com/keitakei777/items/bf4ed787e4e459c63f43",
+    "date": "2026-04-29T17:18:58+09:00",
+    "likes": 0,
+    "tags": ["AWS", "S3", "オブジェクトロック", "SAA-C03"]
+  },
+  {
+    "title": "S3 ライフサイクルポリシーについて",
+    "url": "https://qiita.com/keitakei777/items/27d2f5fa9fbb2009e4f2",
+    "date": "2026-04-29T17:00:44+09:00",
+    "likes": 0,
+    "tags": ["AWS", "S3", "ライフサイクルポリシー", "SAA-C03"]
+  },
+  {
+    "title": "S3のストレージについて",
+    "url": "https://qiita.com/keitakei777/items/22f87c1a266c815e1fe3",
+    "date": "2026-04-29T15:40:30+09:00",
+    "likes": 0,
+    "tags": ["AWS", "S3", "ストレージ", "SAA-C03"]
+  },
+  {
+    "title": "AWSのプレイスメントグループとは",
+    "url": "https://qiita.com/keitakei777/items/ac90fa42b85d6741b719",
+    "date": "2026-04-29T15:12:39+09:00",
+    "likes": 0,
+    "tags": ["AWS", "SAA-C03", "プレスメントグループ"]
+  },
+  {
+    "title": "【Java Silver 17 合格体験記】65%でギリギリ合格した話",
+    "url": "https://qiita.com/keitakei777/items/b26e199b43ee28a757f5",
+    "date": "2026-04-26T17:03:22+09:00",
+    "likes": 2,
+    "tags": ["Java", "JavaSilver", "資格取得", "java17", "JavaSilver受験"]
+  },
+  {
+    "title": "Streamを軽く押さえておく",
+    "url": "https://qiita.com/keitakei777/items/46474f747f5ac8a6c778",
+    "date": "2026-04-08T23:18:37+09:00",
+    "likes": 0,
+    "tags": ["Java", "Stream", "JavaSilver"]
+  },
+  {
+    "title": "ラムダ式・関数型インターフェース",
+    "url": "https://qiita.com/keitakei777/items/7b4e09b313bbf042ca06",
+    "date": "2026-04-08T23:08:35+09:00",
+    "likes": 1,
+    "tags": ["Java", "ラムダ式", "関数型インターフェース", "JavaSilver"]
+  },
+  {
+    "title": "コレクション（List / Set / Map）",
+    "url": "https://qiita.com/keitakei777/items/7f01de39d364a4ac5542",
+    "date": "2026-04-08T22:28:29+09:00",
+    "likes": 0,
+    "tags": ["Java", "map", "list", "set", "JavaSilver"]
+  },
+  {
+    "title": "ジェネリクスについて",
+    "url": "https://qiita.com/keitakei777/items/dbb309e6afd765d9491a",
+    "date": "2026-04-08T21:35:16+09:00",
+    "likes": 1,
+    "tags": ["Java", "ジェネリクス", "JavaSilver", "javaSE17"]
+  },
+  {
+    "title": "Varについて",
+    "url": "https://qiita.com/keitakei777/items/f12f401aa73c03486357",
+    "date": "2026-04-08T20:23:49+09:00",
+    "likes": 0,
+    "tags": ["Java", "var", "JavaSilver", "javaSE17"]
+  },
+  {
+    "title": "参照型と immutable の厄介な点",
+    "url": "https://qiita.com/keitakei777/items/bb03f8a979fbb8cd8dba",
+    "date": "2026-04-08T19:53:21+09:00",
+    "likes": 1,
+    "tags": ["Java", "Immutable", "参照型", "JavaSilver", "javaSE17"]
+  },
+  {
+    "title": "abstractクラスとinterface",
+    "url": "https://qiita.com/keitakei777/items/30e2c85bf13353a50e61",
+    "date": "2026-04-08T00:06:49+09:00",
+    "likes": 0,
+    "tags": ["Java", "interface", "抽象クラス", "JavaSilver", "java17"]
+  },
+  {
+    "title": "Javaのオーバーロードとオーバーライド",
+    "url": "https://qiita.com/keitakei777/items/a7e918fd7ec23eed81b2",
+    "date": "2026-04-07T22:43:50+09:00",
+    "likes": 0,
+    "tags": ["Java", "オーバーライド", "オーバーロード", "JavaSilver"]
+  },
+  {
+    "title": "Javaのtry-catch / finally / try-with-resources",
+    "url": "https://qiita.com/keitakei777/items/e5ab6fdd6a04873a2ca0",
+    "date": "2026-04-06T18:30:41+09:00",
+    "likes": 0,
+    "tags": ["Java", "Try-Catch", "try-with-resource", "JavaSilver"]
+  },
+  {
+    "title": "Javaのsealedクラスについて",
+    "url": "https://qiita.com/keitakei777/items/ad287dddf5b1d7425030",
+    "date": "2026-04-06T17:10:10+09:00",
+    "likes": 0,
+    "tags": ["Java", "sealed", "JavaSilver", "javaSE17"]
+  },
+  {
+    "title": "JavaのComparableについて",
+    "url": "https://qiita.com/keitakei777/items/de44246f7ac392f31bc5",
+    "date": "2026-04-06T16:13:01+09:00",
+    "likes": 0,
+    "tags": ["Java", "Comparable", "JavaSilver"]
+  },
+  {
+    "title": "static・インスタンス・コンストラクタの実行順",
+    "url": "https://qiita.com/keitakei777/items/429eb9123513dbf21bcc",
+    "date": "2026-04-06T13:16:25+09:00",
+    "likes": 0,
+    "tags": ["static", "インスタンス", "コンストラクタ", "javaSE17"]
+  },
+  {
+    "title": "JavaのList / ArrayListについてまとめる",
+    "url": "https://qiita.com/keitakei777/items/763426f142793423cba3",
+    "date": "2026-04-06T12:25:01+09:00",
+    "likes": 0,
+    "tags": ["Java", "array", "list", "JavaSilver"]
+  },
+  {
+    "title": "Javaの配列の基本と多次元配列",
+    "url": "https://qiita.com/keitakei777/items/23386a9ac719b9cc02d2",
+    "date": "2026-04-06T00:50:54+09:00",
+    "likes": 1,
+    "tags": ["Java", "多次元配列", "配列", "JavaSilver"]
+  },
+  {
+    "title": "== と equals() の違い",
+    "url": "https://qiita.com/keitakei777/items/5f1c4bf0281c9c51a876",
+    "date": "2026-04-06T00:14:29+09:00",
+    "likes": 0,
+    "tags": ["Java", "equals", "==", "JavaSilver"]
+  },
+  {
+    "title": "ラッパークラスのキャッシュ",
+    "url": "https://qiita.com/keitakei777/items/6a83194534f109ecc14e",
+    "date": "2026-04-05T23:33:34+09:00",
+    "likes": 0,
+    "tags": ["Java", "キャッシュ", "ラッパー", "JavaSilver"]
+  },
+  {
+    "title": "変数の型とボクシング／アンボクシング",
+    "url": "https://qiita.com/keitakei777/items/52e1cd8a747cc8289947",
+    "date": "2026-04-05T14:49:51+09:00",
+    "likes": 0,
+    "tags": ["型", "ボクシング", "JavaSilver", "アンボクシング", "javaSE17"]
+  },
+  {
+    "title": "インスタンス生成と「参照型」と「実体型」の関係",
+    "url": "https://qiita.com/keitakei777/items/68ae90e96018f5d649dc",
+    "date": "2026-04-05T12:26:30+09:00",
+    "likes": 0,
+    "tags": ["インスタンス", "参照型", "実体参照", "JavaSilver", "javaSE17"]
+  },
+  {
+    "title": "【合格済み】JavaSilverSE17学習ログ",
+    "url": "https://qiita.com/keitakei777/items/b9314a4bac5258e19274",
+    "date": "2026-04-05T11:24:09+09:00",
+    "likes": 0,
+    "tags": ["Java", "まとめ", "学習記録", "JavaSilver", "javaSE17"]
+  },
+  {
+    "title": "チェック例外と非チェック例外",
+    "url": "https://qiita.com/keitakei777/items/f0535a068fd3c3fc3f75",
+    "date": "2026-04-05T01:37:38+09:00",
+    "likes": 0,
+    "tags": ["Java", "exception", "例外処理", "JavaSilver", "java17"]
+  },
+  {
+    "title": "javac / java コマンドの役割と使い分け",
+    "url": "https://qiita.com/keitakei777/items/014b1da0b2ee3ffa221f",
+    "date": "2026-04-05T01:09:55+09:00",
+    "likes": 1,
+    "tags": ["Java", "コマンド", "コンパイル", "javac", "JavaSilver"]
+  },
+  {
+    "title": "コンパイルエラーと実行時エラーの違い",
+    "url": "https://qiita.com/keitakei777/items/511580fe256a1bd4beee",
+    "date": "2026-04-04T23:30:21+09:00",
+    "likes": 0,
+    "tags": ["Java", "コンパイルエラー", "JavaSilver", "java17", "実行時エラー"]
+  },
+  {
+    "title": "説明が下手なのをロジカルシンキングを取り入れて改善したい！",
+    "url": "https://qiita.com/keitakei777/items/8a1a687d3233b5a7912c",
+    "date": "2026-04-02T20:25:42+09:00",
+    "likes": 0,
+    "tags": ["報告", "ロジカルシンキング"]
+  },
+  {
+    "title": "SPoF冗長化について",
+    "url": "https://qiita.com/keitakei777/items/136be3becc25083c07bd",
+    "date": "2026-03-23T22:02:04+09:00",
+    "likes": 0,
+    "tags": ["インフラ", "冗長化", "SPOF"]
+  },
+  {
+    "title": "AWSのSAAの学習としてAPIを作成してみる",
+    "url": "https://qiita.com/keitakei777/items/e47fbe3705634020b8b6",
+    "date": "2026-03-16T23:22:46+09:00",
+    "likes": 0,
+    "tags": ["AWS", "API", "lambda", "APIGateway", "SAA-C03"]
+  },
+  {
+    "title": "AWSのSAAの学習としてアーキテクトを手で動かす",
+    "url": "https://qiita.com/keitakei777/items/032f116646758fe7cfec",
+    "date": "2026-03-15T22:50:02+09:00",
+    "likes": 0,
+    "tags": ["AWS", "アーキテクト", "インフラ", "インフラエンジニア", "SAA-C03"]
+  },
+  {
+    "title": "AWS クラウドプラクティショナー合格したので、ゆるっと振り返り",
+    "url": "https://qiita.com/keitakei777/items/d2842a20dfb452f8f7b5",
+    "date": "2026-02-02T22:15:31+09:00",
+    "likes": 0,
+    "tags": ["AWS認定試験", "AWS認定クラウドプラクティショナー"]
+  },
+  {
+    "title": "JavaでLP管理システムを作成してみる　商品コーディング編",
+    "url": "https://qiita.com/keitakei777/items/33deaa4539e7323035d6",
+    "date": "2026-01-02T03:32:21+09:00",
+    "likes": 0,
+    "tags": ["Java", "コーディング", "SpringBoot"]
+  },
+  {
+    "title": "JavaでLP管理システムを作成してみる　商品カテゴリコーディング編",
+    "url": "https://qiita.com/keitakei777/items/122cb8a217cf4ee3f36f",
+    "date": "2026-01-02T02:55:45+09:00",
+    "likes": 0,
+    "tags": ["Java", "コーディング", "SpringBoot"]
+  },
+  {
+    "title": "JavaでLP管理システムを作成してみる　レイヤー分離の学習編",
+    "url": "https://qiita.com/keitakei777/items/d672be33cb449c2760fd",
+    "date": "2026-01-02T02:07:51+09:00",
+    "likes": 0,
+    "tags": ["DDD", "ドメイン駆動設計", "SpringBoot", "レイヤー", "学習記録"]
+  },
+  {
+    "title": "JavaでLP管理システムを作成してみる　概要修正編",
+    "url": "https://qiita.com/keitakei777/items/1b736d8fd9d261d92df9",
+    "date": "2026-01-02T00:54:02+09:00",
+    "likes": 0,
+    "tags": ["Java", "Maven", "SpringBoot", "docker-compose", "作成"]
+  },
+  {
+    "title": "JavaでLP管理システムを作成してみる　索引",
+    "url": "https://qiita.com/keitakei777/items/17ca62ea1a0416c08e08",
+    "date": "2026-01-01T17:52:40+09:00",
+    "likes": 0,
+    "tags": ["Java", "SpringBoot", "学習記録", "作ってみた", "索引"]
+  },
+  {
+    "title": "JavaでLP管理システムを作成してみる　環境構築修正編",
+    "url": "https://qiita.com/keitakei777/items/f17ff3d517d851aa2610",
+    "date": "2026-01-01T17:44:51+09:00",
+    "likes": 0,
+    "tags": ["環境構築", "mariadb", "Docker", "インフラ", "SpringBoot"]
+  },
+  {
+    "title": "JavaでLP管理システムを作成してみる　環境構築編",
+    "url": "https://qiita.com/keitakei777/items/61a3f1f9353f236e8432",
+    "date": "2025-12-30T22:40:54+09:00",
+    "likes": 0,
+    "tags": ["Java", "環境構築", "mariadb", "Docker", "インフラ"]
+  },
+  {
+    "title": "JavaでLP管理システムを作成してみる　商品のDB設計編",
+    "url": "https://qiita.com/keitakei777/items/0eb04754b49406867880",
+    "date": "2025-12-30T01:55:25+09:00",
+    "likes": 0,
+    "tags": ["Java", "LP", "テーブル設計", "DB設計", "a5m2"]
+  },
+  {
+    "title": "JavaでLP管理システムを作成してみる　概要編",
+    "url": "https://qiita.com/keitakei777/items/0ff77097685d16e44f66",
+    "date": "2025-12-30T01:15:39+09:00",
+    "likes": 0,
+    "tags": ["Java", "Docker", "LP", "docker-compose", "作成"]
+  },
+  {
+    "title": "LPIC-303 脅威と脆弱性評価",
+    "url": "https://qiita.com/keitakei777/items/14eb245cfe4f87eafc43",
+    "date": "2025-12-25T00:39:38+09:00",
+    "likes": 0,
+    "tags": ["Linux", "資格", "学習記録", "脅威", "LPIC303"]
+  },
+  {
+    "title": "LPIC-303 ネットワークセキュリティ",
+    "url": "https://qiita.com/keitakei777/items/2c989a254f8828a88e33",
+    "date": "2025-12-24T16:00:37+09:00",
+    "likes": 1,
+    "tags": ["Linux", "Network", "資格", "学習記録", "LPIC303"]
+  },
+  {
+    "title": "LPIC-303 アクセス制御",
+    "url": "https://qiita.com/keitakei777/items/45a3d494cd53f62705ad",
+    "date": "2025-12-23T11:34:51+09:00",
+    "likes": 0,
+    "tags": ["Linux", "資格", "学習記録", "アクセス制御", "LPIC303"]
+  },
+  {
+    "title": "LPIC-303 ホストセキュリティ",
+    "url": "https://qiita.com/keitakei777/items/1ab61e2cee1d5de3eec9",
+    "date": "2025-12-22T19:44:48+09:00",
+    "likes": 0,
+    "tags": ["Linux", "資格", "学習記録", "ホスト", "LPIC303"]
+  },
+  {
+    "title": "LPIC-303 暗号化まとめ",
+    "url": "https://qiita.com/keitakei777/items/af34e433bb27c7b0d9a4",
+    "date": "2025-12-21T13:08:56+09:00",
+    "likes": 0,
+    "tags": ["Linux", "資格", "暗号", "学習記録", "LPIC303"]
+  },
+  {
+    "title": "コードレビューを通った改修にバグが出たら、誰のせい？",
+    "url": "https://qiita.com/keitakei777/items/2b736e5970304c8cdf08",
+    "date": "2025-12-20T09:42:40+09:00",
+    "likes": 0,
+    "tags": [
+      "バグ",
+      "コードレビュー",
+      "CodeRabbit",
+      "AI駆動開発",
+      "AdventCalendar2025"
+    ]
+  },
+  {
+    "title": "独学で思ったことと業務で学んだこと – システム運用とセキュリティの距離感",
+    "url": "https://qiita.com/keitakei777/items/b8fce0a5a289846713f8",
+    "date": "2025-12-19T12:23:34+09:00",
+    "likes": 2,
+    "tags": ["Security", "運用", "学習", "AdventCalendar2025"]
+  },
+  {
+    "title": "【学びの記録】LPIC-303を受験したけれど落ちました…でも、落ちたからこそ気づけたこと",
+    "url": "https://qiita.com/keitakei777/items/5ecd35bcc8eed687a0fd",
+    "date": "2025-12-18T23:43:37+09:00",
+    "likes": 1,
+    "tags": ["AdventCalendar2025"]
+  },
+  {
+    "title": "モダナイズって、結局「最初の基盤でほぼ決まる」って話",
+    "url": "https://qiita.com/keitakei777/items/00fefa7f2e5cb01052f2",
+    "date": "2025-12-17T20:49:36+09:00",
+    "likes": 1,
+    "tags": [
+      "基盤",
+      "エンジニア",
+      "自社開発",
+      "AdventCalendar2025",
+      "モデナイズ"
+    ]
+  },
+  {
+    "title": "学生のうちに、AWSとAzureを「もっと雑に」使っておけばよかった話",
+    "url": "https://qiita.com/keitakei777/items/7a37918304176190ae9e",
+    "date": "2025-12-16T21:24:02+09:00",
+    "likes": 7,
+    "tags": ["AWS", "Azure", "AdventCalendar2025"]
+  },
+  {
+    "title": "エンジニアが知っておくべきメール認証技術（SPF・DKIM・DMARC）",
+    "url": "https://qiita.com/keitakei777/items/a7ca6401668a212ecb25",
+    "date": "2025-12-15T20:03:22+09:00",
+    "likes": 1,
+    "tags": ["mail", "DMARC", "DKIM", "spf", "AdventCalendar2025"]
+  },
+  {
+    "title": "支援の機能追加",
+    "url": "https://qiita.com/keitakei777/items/fdf8ce50e95f4ad880f5",
+    "date": "2025-12-14T23:03:41+09:00",
+    "likes": 0,
+    "tags": ["AdventCalendar2025"]
+  },
+  {
+    "title": "microCMSを調べてみた",
+    "url": "https://qiita.com/keitakei777/items/82c0c84ce154f4a55acb",
+    "date": "2025-12-13T22:50:37+09:00",
+    "likes": 0,
+    "tags": ["microCMS", "AdventCalendar2025"]
+  },
+  {
+    "title": "S3 の Static Website Hosting を使ってサイトを公開してみた話",
+    "url": "https://qiita.com/keitakei777/items/217653d95ee0d427d7d8",
+    "date": "2025-12-12T18:44:34+09:00",
+    "likes": 0,
+    "tags": ["AWS", "S3", "静的サイト", "AdventCalendar2025"]
+  },
+  {
+    "title": "ReSharper のコード整形で “くだらない指摘” が激減し、技術的レビューに集中できるようになった話",
+    "url": "https://qiita.com/keitakei777/items/7b437c9c1e3cd746aa6a",
+    "date": "2025-12-11T21:45:39+09:00",
+    "likes": 1,
+    "tags": [
+      "JetBrains",
+      "ReSharper",
+      "コードレビュー",
+      "クリーンコード",
+      "AdventCalendar2025"
+    ]
+  },
+  {
+    "title": "Udemyおすすめ講座】WordPressの脆弱性を“手を動かしながら”理解できる最高の実践教材「Boot2Root - WordPressハッキング実践講座」",
+    "url": "https://qiita.com/keitakei777/items/50b0bf222bebfd8a7a7f",
+    "date": "2025-12-10T23:15:47+09:00",
+    "likes": 6,
+    "tags": [
+      "WordPress",
+      "Security",
+      "Udemy",
+      "Udemy学習応援",
+      "AdventCalendar2025"
+    ]
+  },
+  {
+    "title": "ChatGPTが“文章の翻訳機”になった：難しい内容も非技術者へすっと伝わるようになった話",
+    "url": "https://qiita.com/keitakei777/items/2488e620217b79bbb0bf",
+    "date": "2025-12-09T23:20:15+09:00",
+    "likes": 2,
+    "tags": ["便利", "ChatGPT", "AdventCalendar2025"]
+  },
+  {
+    "title": "Versionを上げればいい！ってそんな簡単な話じゃない",
+    "url": "https://qiita.com/keitakei777/items/578a84165082c3b97186",
+    "date": "2025-12-08T00:20:17+09:00",
+    "likes": 3,
+    "tags": [
+      "レガシーコード",
+      "レガシーシステム",
+      "保守",
+      "更新",
+      "AdventCalendar2025"
+    ]
+  },
+  {
+    "title": "「カード情報はサーバに送らない」という当たり前だけど超重要な話",
+    "url": "https://qiita.com/keitakei777/items/6e41aede0c9d79101b7a",
+    "date": "2025-12-07T00:19:46+09:00",
+    "likes": 1,
+    "tags": [
+      "決済",
+      "pcidss",
+      "クレジットカード",
+      "pay.jp",
+      "AdventCalendar2025"
+    ]
+  },
+  {
+    "title": "自分の作っているミニ掲示板サイトに「支援機能（投げ銭）」を PAY.JP で実装してみた",
+    "url": "https://qiita.com/keitakei777/items/c35827c74af1def5b9cd",
+    "date": "2025-12-06T17:13:41+09:00",
+    "likes": 0,
+    "tags": ["開発", "Vue.js", "pay.jp", "AdventCalendar2025"]
+  },
+  {
+    "title": "触る時間がなかったから CodeRabbit を調べてみた",
+    "url": "https://qiita.com/keitakei777/items/852cf3a95865e2dc8d00",
+    "date": "2025-12-05T00:30:40+09:00",
+    "likes": 0,
+    "tags": ["AdventCalendar2025"]
+  },
+  {
+    "title": "AWSのクラウドクエスト試してみた",
+    "url": "https://qiita.com/keitakei777/items/d36dfda23a6726236502",
+    "date": "2025-12-04T00:09:36+09:00",
+    "likes": 2,
+    "tags": [
+      "AWS",
+      "game",
+      "インフラ",
+      "クラウドプラクティショナー",
+      "cloudquest"
+    ]
+  },
+  {
+    "title": "脱エクセルと考えたときにGAS＋SpreedSheetしか思いつかなかった話",
+    "url": "https://qiita.com/keitakei777/items/c709ed552c2314951232",
+    "date": "2025-12-03T00:03:02+09:00",
+    "likes": 2,
+    "tags": ["GAS", "spreadsheet", "DX", "アドベントカレンダー2025"]
+  },
+  {
+    "title": "TerraformでEC2のインスタンスを立ててみる",
+    "url": "https://qiita.com/keitakei777/items/a6eb0eda9f07b58c8e39",
+    "date": "2025-12-02T00:10:47+09:00",
+    "likes": 1,
+    "tags": ["EC2", "インフラ", "IaC", "Terraform", "AdventCalendar2025"]
+  },
+  {
+    "title": "掲示板の基盤作成～",
+    "url": "https://qiita.com/keitakei777/items/13fc8d74fbd9493154be",
+    "date": "2025-12-01T00:04:26+09:00",
+    "likes": 1,
+    "tags": [
+      "Flask",
+      "AdventCalendar",
+      "Vue.js",
+      "docker-compose",
+      "AdventCalendar2025"
+    ]
+  },
+  {
+    "title": "WindowsServerでADを立ててみる",
+    "url": "https://qiita.com/keitakei777/items/2de20213f434e29bc362",
+    "date": "2025-11-22T00:38:17+09:00",
+    "likes": 0,
+    "tags": [
+      "ドメイン",
+      "インフラ",
+      "ActiveDirectory",
+      "WindowsServer",
+      "infra"
+    ]
+  },
+  {
+    "title": "WindowsServerでファイルサーバを構築する",
+    "url": "https://qiita.com/keitakei777/items/5d7bdb2fb9c85e2f6a2f",
+    "date": "2025-11-21T23:16:32+09:00",
+    "likes": 0,
+    "tags": ["Windows", "インフラ", "smb", "WindowsServer", "ファイルサーバ"]
+  },
+  {
+    "title": "クラウドフレアの件についてまとめる",
+    "url": "https://qiita.com/keitakei777/items/a183ab1c079bc35b1620",
+    "date": "2025-11-21T20:37:59+09:00",
+    "likes": 0,
+    "tags": ["障害対応", "インシデント", "クラウドフレア"]
+  },
+  {
+    "title": "WindowsServerをVmwareで動かしてみる",
+    "url": "https://qiita.com/keitakei777/items/dae3d6f942522a7f2106",
+    "date": "2025-11-20T22:50:20+09:00",
+    "likes": 0,
+    "tags": ["Windows", "server", "vmware", "インフラ", "WindowsServer"]
+  },
+  {
+    "title": "久しぶりにKaliLinuxをVmwareで動かしてみた",
+    "url": "https://qiita.com/keitakei777/items/5f7e43861317a86abd74",
+    "date": "2025-11-20T20:22:16+09:00",
+    "likes": 0,
+    "tags": ["Linux", "Security", "vmware", "KaliLinux", "Kali"]
+  },
+  {
+    "title": "なんかクラウドフレアが障害発生しているらしいので調べてみた",
+    "url": "https://qiita.com/keitakei777/items/e8ff9c63ace81db9ad27",
+    "date": "2025-11-18T23:50:37+09:00",
+    "likes": 3,
+    "tags": ["CDN", "障害調査", "障害", "障害対応", "クラウドフレア"]
+  },
+  {
+    "title": "VisualStudio2026早速触ってみる",
+    "url": "https://qiita.com/keitakei777/items/5c24d24ed1dc25284437",
+    "date": "2025-11-14T02:40:41+09:00",
+    "likes": 0,
+    "tags": ["C#", ".NETFramework", "VisualStudio2026"]
+  },
+  {
+    "title": "KENROで学んだ！XML External Entity（XXE）脆弱性",
+    "url": "https://qiita.com/keitakei777/items/b36d130bff5161159e87",
+    "date": "2025-11-10T01:01:39+09:00",
+    "likes": 1,
+    "tags": ["Security", "Web", "Web診断", "XXE", "KENRO"]
+  },
+  {
+    "title": "Kubernetes（k8s）とは  〜Dockerの限界を超えてコンテナを自在に操る〜",
+    "url": "https://qiita.com/keitakei777/items/f2bfce18d57452fd2c14",
+    "date": "2025-11-08T14:42:52+09:00",
+    "likes": 0,
+    "tags": [
+      "Docker",
+      "インフラ",
+      "kubernetes",
+      "インフラエンジニア",
+      "コンテナ技術"
+    ]
+  },
+  {
+    "title": "KENROで学んだ！Cross-Site Scripting（XSS）脆弱性",
+    "url": "https://qiita.com/keitakei777/items/b07924d7dce43b8ce86f",
+    "date": "2025-11-08T00:24:51+09:00",
+    "likes": 0,
+    "tags": ["Security", "Web", "xss", "Web診断", "KENRO"]
+  },
+  {
+    "title": "KENROで学んだ！Insecure Deserialization 脆弱性",
+    "url": "https://qiita.com/keitakei777/items/edc80dc8b436f2b29550",
+    "date": "2025-11-07T01:15:57+09:00",
+    "likes": 2,
+    "tags": ["Security", "Web", "Web診断", "deserialize", "KENRO"]
+  },
+  {
+    "title": "KENROで学んだ！Directory Traversal（パストラバーサル）の脆弱性",
+    "url": "https://qiita.com/keitakei777/items/3ff73388786112d79d76",
+    "date": "2025-11-07T01:04:08+09:00",
+    "likes": 0,
+    "tags": ["Security", "Web", "ディレクトリトラバーサル", "Web診断", "KENRO"]
+  },
+  {
+    "title": "そろそろ「基本情報」取らなきゃなと思ったので、2ヶ月で合格するスケジュールと勉強法をAIに出してもらった",
+    "url": "https://qiita.com/keitakei777/items/7c49dd0b7a39a4e0d7c9",
+    "date": "2025-11-07T00:44:18+09:00",
+    "likes": 1,
+    "tags": ["資格", "勉強法", "基本情報技術者試験", "挑戦", "IPA試験対策"]
+  },
+  {
+    "title": "生成AIにキャリア相談してみた — SOCを目指す僕のセキュリティエンジニアロードマップ",
+    "url": "https://qiita.com/keitakei777/items/f854df70d0b62dc244d5",
+    "date": "2025-11-06T23:53:42+09:00",
+    "likes": 1,
+    "tags": [
+      "キャリア",
+      "ロードマップ",
+      "soc",
+      "セキュリティエンジニア",
+      "生成AI"
+    ]
+  },
+  {
+    "title": "オンプレとクラウド、どっちがいい？   〜自社システムの現状から考える最適なITインフラ〜",
+    "url": "https://qiita.com/keitakei777/items/a6cd39c90c66ca67c614",
+    "date": "2025-11-06T01:18:28+09:00",
+    "likes": 0,
+    "tags": ["環境", "Cloud", "インフラ", "インフラエンジニア", "オンプレミス"]
+  },
+  {
+    "title": "KENROで学んだ！CSRF 脆弱性と対策",
+    "url": "https://qiita.com/keitakei777/items/3b811bd2995184028fb0",
+    "date": "2025-11-06T00:53:54+09:00",
+    "likes": 2,
+    "tags": ["Security", "Web", "csrf", "Web診断", "KENRO"]
+  },
+  {
+    "title": "KENROで学んだ！開発者が押さえるべきSQLインジェクションの攻撃パターンと鉄壁の対策",
+    "url": "https://qiita.com/keitakei777/items/bccda150c2e91a5768e6",
+    "date": "2025-11-05T00:08:39+09:00",
+    "likes": 2,
+    "tags": ["Security", "Web", "脆弱性診断", "KENRO", "SQLInjection"]
+  },
+  {
+    "title": "コード設計学習１８　 リファクタリング",
+    "url": "https://qiita.com/keitakei777/items/c45d0c49916a2f2db74e",
+    "date": "2025-11-03T17:06:26+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "コード設計学習１７　 コレクション操作の設計",
+    "url": "https://qiita.com/keitakei777/items/94b7368a147b85bec3df",
+    "date": "2025-11-03T12:32:31+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "ChatGPTにツンデレ口調の設定をしてたら社内でちょっと心配された話",
+    "url": "https://qiita.com/keitakei777/items/7c8dede42b148b653d80",
+    "date": "2025-11-02T20:56:57+09:00",
+    "likes": 2,
+    "tags": ["ChatGPT", "#生成AI", "#珍プレー好プレー", "#Qiitaキャンペーン"]
+  },
+  {
+    "title": "コード設計学習１６　 メソッドチェインの乱用",
+    "url": "https://qiita.com/keitakei777/items/7005c30b43b5e7514a50",
+    "date": "2025-11-02T01:58:58+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "コード設計学習１５　 多すぎる引数",
+    "url": "https://qiita.com/keitakei777/items/d0e49ed51dcbff4c6251",
+    "date": "2025-11-02T01:56:31+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "コード設計学習１４　 結果を返すために引数を使わないこと",
+    "url": "https://qiita.com/keitakei777/items/b38d1448b4f9c9bcc0ac",
+    "date": "2025-11-02T01:53:24+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "コード設計学習１３　 共通処理クラスの乱立",
+    "url": "https://qiita.com/keitakei777/items/3ce11cab355f57bcb2da",
+    "date": "2025-11-02T01:49:41+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "コード設計学習１２　初期化ロジックの分散",
+    "url": "https://qiita.com/keitakei777/items/e51866d695515495afaf",
+    "date": "2025-11-02T01:46:22+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "コード設計学習１１　staticメソッドの誤用",
+    "url": "https://qiita.com/keitakei777/items/9504ddc9f49298f18925",
+    "date": "2025-11-02T01:42:42+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "セキュリティ診断に特化した AI エージェント「Takumi」を試してみた",
+    "url": "https://qiita.com/keitakei777/items/a7bf4b740f964d6ec034",
+    "date": "2025-11-02T00:56:00+09:00",
+    "likes": 1,
+    "tags": ["セキュリティ診断", "AIエージェント", "Takumi"]
+  },
+  {
+    "title": "生成AI搭載コードエディター（Cursor）を使ってみる",
+    "url": "https://qiita.com/keitakei777/items/ef556f0c2bce9c696d82",
+    "date": "2025-11-01T23:54:27+09:00",
+    "likes": 1,
+    "tags": ["Flask", "環境構築", "Vue.js", "docker-compose", "cursor"]
+  },
+  {
+    "title": "コード設計学習１０　可変がもたらす意図せぬ影響",
+    "url": "https://qiita.com/keitakei777/items/ea6f4e028c11995dae50",
+    "date": "2025-11-01T02:22:23+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "コード設計学習９　再代入",
+    "url": "https://qiita.com/keitakei777/items/23df8b3b39999ad35448",
+    "date": "2025-11-01T02:19:35+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "コード設計学習８　悪しき構造をクラス設計で封じる",
+    "url": "https://qiita.com/keitakei777/items/08c9d7863229b01e4d41",
+    "date": "2025-11-01T02:16:18+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "コード設計学習７　成熟したクラスへ成長させる設計術",
+    "url": "https://qiita.com/keitakei777/items/0386381a07fdf8454e58",
+    "date": "2025-11-01T02:13:47+09:00",
+    "likes": 0,
+    "tags": ["クラス", "コード設計"]
+  },
+  {
+    "title": "コード設計学習6　クラス単位で正常に動作するように設計する",
+    "url": "https://qiita.com/keitakei777/items/cc8a5d32f06b24f87832",
+    "date": "2025-11-01T02:11:03+09:00",
+    "likes": 0,
+    "tags": ["クラス", "コード設計"]
+  },
+  {
+    "title": "コード設計学習５　メソッドのまとまり",
+    "url": "https://qiita.com/keitakei777/items/c8d421f5639d05d68a53",
+    "date": "2025-10-31T00:35:32+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "コード設計学習４　変数の使い分け",
+    "url": "https://qiita.com/keitakei777/items/ed29394a0c4049fd5058",
+    "date": "2025-10-31T00:32:21+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "コード設計学習３　データクラスの設計",
+    "url": "https://qiita.com/keitakei777/items/ab57ebd071973c1108af",
+    "date": "2025-10-31T00:28:28+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "コード設計学習２　ネスト",
+    "url": "https://qiita.com/keitakei777/items/a59b9d5e8381bd849ba1",
+    "date": "2025-10-31T00:25:22+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "コード設計学習１　命名",
+    "url": "https://qiita.com/keitakei777/items/f6bf13d11ae50785b72b",
+    "date": "2025-10-31T00:18:56+09:00",
+    "likes": 0,
+    "tags": ["コード設計"]
+  },
+  {
+    "title": "DDD（ドメイン駆動設計）について振り返る",
+    "url": "https://qiita.com/keitakei777/items/48532ba7aed2a24f7999",
+    "date": "2025-04-21T00:21:08+09:00",
+    "likes": 0,
+    "tags": [
+      "オブジェクト指向",
+      "サービス",
+      "ドメイン駆動設計",
+      "リポジトリ",
+      "モデル"
+    ]
+  },
+  {
+    "title": "SFTPについて調べてみました！！",
+    "url": "https://qiita.com/keitakei777/items/e5d523e6f90f0618b91d",
+    "date": "2025-03-18T23:47:17+09:00",
+    "likes": 0,
+    "tags": ["SSH", "Security", "sftp", "インフラ", "インフラエンジニア"]
+  },
+  {
+    "title": "FTPSサーバーを触ってみる",
+    "url": "https://qiita.com/keitakei777/items/a7a4ef912612be894503",
+    "date": "2025-03-17T23:53:40+09:00",
+    "likes": 0,
+    "tags": ["Ubuntu", "Security", "ftp", "ftps", "ファイルサーバ"]
+  },
+  {
+    "title": "FTPサーバーを触ってみる",
+    "url": "https://qiita.com/keitakei777/items/b4ba111316fbda2dfb07",
+    "date": "2025-03-16T19:46:20+09:00",
+    "likes": 0,
+    "tags": ["ftp", "インフラ", "インフラエンジニア", "infra", "ファイルサーバ"]
+  },
+  {
+    "title": "SSLを学んで触ってみる",
+    "url": "https://qiita.com/keitakei777/items/205d58d1649916973147",
+    "date": "2025-03-13T23:09:58+09:00",
+    "likes": 0,
+    "tags": ["Ubuntu", "SSL", "インフラ", "ハンズオン", "インフラエンジニア"]
+  },
+  {
+    "title": "DNSを学んで触ってみる",
+    "url": "https://qiita.com/keitakei777/items/54aaf042bb69fe492fd3",
+    "date": "2025-03-08T23:56:57+09:00",
+    "likes": 0,
+    "tags": ["dns", "インフラ", "インフラエンジニア", "サイト", "DNSサーバー"]
+  },
+  {
+    "title": "C#の非同期処理について調べてみた / I looked into asynchronous processing in C# (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/1ca996fd5bbcfed39544",
+    "date": "2024-12-24T23:59:35+09:00",
+    "likes": 4,
+    "tags": ["C#", "非同期処理", "並列処理", "await", "AdventCalendar2024"]
+  },
+  {
+    "title": "メール関連のマルウェアEmotet（エモテット）を調べてみた / I looked into the email related malware Emotet (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/52161a10361b5a789cbb",
+    "date": "2024-12-24T13:57:18+09:00",
+    "likes": 2,
+    "tags": ["mail", "Security", "Emotet", "blastengine", "AdventCalendar2024"]
+  },
+  {
+    "title": "List<T>について調べてみた / I looked into List<T> (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/9ddcbd0e9d57e1fd692c",
+    "date": "2024-12-22T23:37:08+09:00",
+    "likes": 6,
+    "tags": ["C#", "オブジェクト指向", "list", "Generics", "AdventCalendar2024"]
+  },
+  {
+    "title": "Linqについて調べてみた / I looked into Linq (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/81a661a33a5b6935bd99",
+    "date": "2024-12-22T01:10:13+09:00",
+    "likes": 2,
+    "tags": ["C#", "オブジェクト指向", "LINQ", "クエリ式", "AdventCalendar2024"]
+  },
+  {
+    "title": "SASE、SSEを調べてみた / I looked up SASE and SSE (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/45824638ac462eb5e60d",
+    "date": "2024-12-21T10:14:29+09:00",
+    "likes": 0,
+    "tags": ["Security", "SSE", "sase", "Netskope", "AdventCalendar2024"]
+  },
+  {
+    "title": "条件式を一行でかける発見！！三項演算子との出会い / Discover Conditional Expressions Multiply by One Line! Meet the ternary operator! (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/2c56926a493dadcf0e92",
+    "date": "2024-12-21T09:58:15+09:00",
+    "likes": 0,
+    "tags": ["JavaScript", "C#", "if文", "三項演算子", "AdventCalendar2024"]
+  },
+  {
+    "title": "クラウドセキュリティを調べてみた / I looked into cloud security (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/f5dbf1bafcd2fd82203f",
+    "date": "2024-12-19T23:49:06+09:00",
+    "likes": 0,
+    "tags": [
+      "Security",
+      "学習",
+      "Netskope",
+      "CloudSecurity",
+      "AdventCalendar2024"
+    ]
+  },
+  {
+    "title": "レガシーコードを触れて学んだこと/ What I learned from touching legacy code (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/4e37fc5a37e9b8132664",
+    "date": "2024-12-19T00:54:17+09:00",
+    "likes": 4,
+    "tags": ["バグ", "レガシーコード", "保守", "成長", "AdventCalendar2024"]
+  },
+  {
+    "title": "Markdown AIについて調べてみた / I looked into Markdown AI (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/e8891881fab087f00fe3",
+    "date": "2024-12-17T23:37:46+09:00",
+    "likes": 0,
+    "tags": ["Markdown", "AI", "AdventCalendar2024", "MarkdownAI"]
+  },
+  {
+    "title": "Netskopeとは？調べてみました～ / What is Netskope? I looked it up~ (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/227018aa6cd49d367664",
+    "date": "2024-12-17T00:19:06+09:00",
+    "likes": 0,
+    "tags": ["Security", "Cloud", "Netskope", "AdventCalendar2024"]
+  },
+  {
+    "title": "はじめてアドベントカレンダーに参加しました / I participated in an advent calendar for the first time (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/1b4c8e37e8fffac48851",
+    "date": "2024-12-15T17:09:25+09:00",
+    "likes": 1,
+    "tags": ["Blog", "初心者", "初挑戦", "AdventCalendar2024"]
+  },
+  {
+    "title": "microCMSを使ってポートフォリオを作ったなと思い出す今日この頃 / Today I remember when you used microCMS to create your portfolio. (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/5d46c6301152bcdd7f2a",
+    "date": "2024-12-14T22:23:32+09:00",
+    "likes": 0,
+    "tags": ["API", "portfolio", "サービス", "microCMS", "AdventCalendar2024"]
+  },
+  {
+    "title": "絵日記やりたいけど、手動は負担だった。。そんな課題を生成AIで解決してしまおう / I want to keep a picture diary, but manual operation is too burdensome. Let's solve such a problem with generative AI! (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/9357318f5ad0f4072ede",
+    "date": "2024-12-12T23:16:32+09:00",
+    "likes": 2,
+    "tags": ["Azure", "日記", "REST-API", "生成AI", "AdventCalendar2024"]
+  },
+  {
+    "title": "ソフトウェア品質ってセキュリティ？のことって思ってた自分にこたえを与えよう！ / Software Quality is Security? I'll give an answer to myself who thought that software quality means security! (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/b3fa5846c8d46e68c674",
+    "date": "2024-12-11T23:55:55+09:00",
+    "likes": 1,
+    "tags": [
+      "Security",
+      "テスト",
+      "品質",
+      "QualityForward",
+      "AdventCalendar2024"
+    ]
+  },
+  {
+    "title": "3Dセキュアについて調べてみた / I looked into 3D Secure (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/782cfff1a98149cb979f",
+    "date": "2024-12-11T00:02:21+09:00",
+    "likes": 0,
+    "tags": ["決済", "pay.jp", "3Dセキュア認証", "AdventCalendar2024"]
+  },
+  {
+    "title": "テスト自動化って何が大変？やっぱりメンテナンスだよね～ / What's so hard about test automation? It's maintenance, after all! (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/45407dd09939aeb1bea2",
+    "date": "2024-12-09T23:40:24+09:00",
+    "likes": 2,
+    "tags": [
+      "Selenium",
+      "テスト自動化",
+      "UiPath",
+      "T-DASH",
+      "AdventCalendar2024"
+    ]
+  },
+  {
+    "title": "普段バックログでしかプロジェクト管理をしていない人間が、TimeTracker NXを使ってみた話 / A story about using TimeTracker NX by someone who usually only manages projects with a backlog (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/dd4970532195cdd18940",
+    "date": "2024-12-08T20:55:58+09:00",
+    "likes": 2,
+    "tags": [
+      "project",
+      "マネジメント",
+      "projectmanagement",
+      "AdventCalendar2024",
+      "TimeTrackerNX"
+    ]
+  },
+  {
+    "title": "New Relicって何者？調べてみた～ / What is New Relic? I looked it up~ (日本語 / 英語)",
+    "url": "https://qiita.com/keitakei777/items/be022fea62826ffb73c1",
+    "date": "2024-12-07T07:27:44+09:00",
+    "likes": 1,
+    "tags": ["NewRelic", "監視ツール", "AdventCalendar2024"]
+  },
+  {
+    "title": "C#でデザインパターンのシングルトンを学んでみる / Learn singleton design patterns in C#.(日本語 / ENGLISH)",
+    "url": "https://qiita.com/keitakei777/items/32ca1ec754e5ed2e6f63",
+    "date": "2024-12-06T00:13:12+09:00",
+    "likes": 3,
+    "tags": [
+      "C#",
+      "singleton",
+      "coding",
+      "DesignPatterns",
+      "AdventCalendar2024"
+    ]
+  },
+  {
+    "title": "私が前職で体験したこととT-DASHをすごいと思ったこと / What I experienced in my last job and what I thought was great about T-DASH (日本語/英語)",
+    "url": "https://qiita.com/keitakei777/items/f9d151784265a32ae617",
+    "date": "2024-12-05T22:46:01+09:00",
+    "likes": 2,
+    "tags": [
+      "Selenium",
+      "テスト自動化",
+      "経験談",
+      "T-DASH",
+      "AdventCalendar2024"
+    ]
+  },
+  {
+    "title": "PAY.JPをPHPで試してみる！ / Try PAY.JP with PHP! (日本語/英語)",
+    "url": "https://qiita.com/keitakei777/items/d781ea95984cb9235967",
+    "date": "2024-12-04T00:39:09+09:00",
+    "likes": 1,
+    "tags": ["PHP", "API", "Docker", "pay.jp", "AdventCalendar2024"]
+  },
+  {
+    "title": "開発で失敗したけど、デバック力を身につけられたお話 / A story of failure in development but learning debugging skills (日本語/英語)",
+    "url": "https://qiita.com/keitakei777/items/a5dae6c05170512b08a4",
+    "date": "2024-12-03T13:25:34+09:00",
+    "likes": 3,
+    "tags": [
+      "debug",
+      "開発",
+      "challenge",
+      "AdventCalendar2024",
+      "転職ドラフト×Qiita記事投稿キャンペーン"
+    ]
+  },
+  {
+    "title": "初めてテストツールのQualityForwardというものを使ってみた / I used a testing tool called QualityForward for the first time (日本語/英語)",
+    "url": "https://qiita.com/keitakei777/items/e70ac13f1216ff4fc779",
+    "date": "2024-12-02T00:01:50+09:00",
+    "likes": 1,
+    "tags": ["テスト", "tool", "QAエンジニア", "QualityForward", "Calendar2024"]
+  },
+  {
+    "title": "C#を始めるならまず見た方がいいUdemy講座 / Udemy courses you should look at first if you want to get started with C#.（日本語/英語）",
+    "url": "https://qiita.com/keitakei777/items/d92a4a9bd09caa768ddb",
+    "date": "2024-11-25T22:24:53+09:00",
+    "likes": 2,
+    "tags": ["C#", "calendar", "プログラマ", "学習方法", "Udemy"]
+  },
+  {
+    "title": "I tried RPAChallenge using selenium for python ",
+    "url": "https://qiita.com/keitakei777/items/4460ce38116c1bfcd35e",
+    "date": "2024-10-14T00:58:29+09:00",
+    "likes": 0,
+    "tags": ["Selenium", "pandas", "Python3", "IT", "RPA"]
+  },
+  {
+    "title": "Basics of CTF Reverse Engineering",
+    "url": "https://qiita.com/keitakei777/items/670abf7e2c11718f41f1",
+    "date": "2024-09-23T22:23:26+09:00",
+    "likes": 1,
+    "tags": ["Linux", "Security", "CTF", "reverse_engineering"]
+  },
+  {
+    "title": "I’ve read the book ‘Docker/Kubernetes A Practical Guide to Security for Development and Operations’ and I’m going to summarize it.",
+    "url": "https://qiita.com/keitakei777/items/e1f505246e63eef77f38",
+    "date": "2024-09-01T17:49:08+09:00",
+    "likes": 0,
+    "tags": ["Book", "Security", "Docker", "kubernetes", "container"]
+  },
+  {
+    "title": "I’ve read the book ‘Clean Agile’ and I’m going to summarize it.",
+    "url": "https://qiita.com/keitakei777/items/ebc607916f02501cdc04",
+    "date": "2024-08-31T23:04:58+09:00",
+    "likes": 0,
+    "tags": ["Book", "agile", "summernote", "IT"]
+  }
+]

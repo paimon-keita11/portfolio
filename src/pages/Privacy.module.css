@@ -1,0 +1,24 @@
+.policy {
+  width: min(82%, 720px);
+  margin: auto;
+  padding: clamp(116px, 16vh, 180px) 0 64px;
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.policy h1 {
+  font-size: clamp(21px, 4.6vw, 46px);
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+.policy h2 {
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 1.16rem;
+  line-height: 1.6;
+  margin: 2em 0 0.5em;
+  letter-spacing: 0;
+}
+.policy a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

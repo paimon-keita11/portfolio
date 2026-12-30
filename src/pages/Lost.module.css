@@ -1,0 +1,58 @@
+.lost {
+  max-width: 1020px;
+  width: 82%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5%;
+  min-height: 100svh;
+  padding: 130px 0 84px;
+}
+.lost > img {
+  width: 48%;
+  height: auto;
+}
+.lost h1 {
+  font-size: clamp(76px, 9vw, 150px);
+  margin: 0;
+  line-height: 1.05;
+}
+.lost h2 {
+  font-weight: 550;
+  line-height: 1.6;
+  font-family: inherit;
+  font-size: clamp(18px, 2vw, 28px);
+  letter-spacing: 0;
+  margin: 20px 0;
+}
+.lost p {
+  line-height: 1.9;
+}
+.lost a {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  padding: 13px 20px;
+  margin-top: 14px;
+  background: var(--surface, #ffffffab);
+}
+.lost a:hover {
+  border-color: var(--sky);
+}
+@media (max-width: 850px) {
+  .lost {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 100px;
+  }
+  .lost > img {
+    width: min(82%, 340px);
+  }
+  .lost p {
+    font-size: 14px;
+    text-wrap: balance;
+  }
+}

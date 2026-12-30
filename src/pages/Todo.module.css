@@ -1,0 +1,113 @@
+.layout {
+  display: grid;
+  grid-template-columns: 40% 55%;
+  gap: 5%;
+  align-items: center;
+  margin: clamp(24px, 6vh, 64px) auto 0;
+  max-width: 1060px;
+}
+.dog {
+  width: 100%;
+  height: auto;
+  max-height: 53svh;
+  object-fit: contain;
+}
+.layout h2 {
+  font:
+    600 clamp(20px, 2vw, 26px)/1.6 "Inter Variable",
+    "Noto Sans JP Variable",
+    sans-serif;
+  letter-spacing: 0.03em;
+  margin: 0 0 20px;
+}
+
+.layout {
+  align-items: start;
+}
+.intro {
+  text-align: center;
+  position: sticky;
+  top: 140px;
+}
+.intro h2 {
+  margin-bottom: 12px;
+}
+.intro .dog {
+  max-height: 39svh;
+}
+.progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-size: 14px;
+}
+.progress progress {
+  max-width: 50%;
+  height: 10px;
+  accent-color: #278888;
+}
+.road section {
+  border-left: 1px dashed #79bccc;
+  padding: 0 0 26px 35px;
+  margin-left: 24px;
+}
+.road section:last-child {
+  border-color: transparent;
+}
+.road h3 {
+  position: relative;
+  margin: 0;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 42px;
+}
+.road h3 svg {
+  position: absolute;
+  left: -57px;
+  top: 0;
+  border: 1px solid var(--line);
+  background: var(--surface, #f1fbfb);
+  border-radius: 50%;
+  box-sizing: content-box;
+  padding: 9px;
+  color: var(--link, #247c85);
+}
+.road ul {
+  padding: 0;
+  margin: 6px 0 0;
+  list-style: none;
+}
+.road li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  line-height: 1.8;
+  padding: 9px 0;
+}
+.road li svg {
+  flex: none;
+  color: #53a6ba;
+}
+@media (max-width: 850px) {
+  .layout {
+    display: block;
+    max-width: 490px;
+    margin-top: 14px;
+  }
+  .intro {
+    position: static;
+    margin-bottom: 36px;
+  }
+  .intro .dog {
+    max-height: 26svh;
+  }
+  .road section {
+    padding-left: 31px;
+  }
+  .road li {
+    font-size: 15px;
+    gap: 8px;
+    text-wrap: pretty;
+  }
+}
