@@ -38,6 +38,8 @@ function start() {
     // eslint-disable-next-line prefer-rest-params
     google.dataLayer?.push(arguments);
   };
+  // Disable automatic views before the Google tag initializes, including linked destinations.
+  send("set", "send_page_view", false);
   send("js", new Date());
   send("config", id, {
     send_page_view: false,

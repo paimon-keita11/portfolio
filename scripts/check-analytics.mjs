@@ -72,6 +72,11 @@ try {
   await p.goto(base + "?email=privateVALUE#/?phone=privateVALUE");
   await p.waitForSelector("h1");
   assert.equal(requests, 1);
+  assert.deepEqual(await p.evaluate(() => Array.from(window.dataLayer[0])), [
+    "set",
+    "send_page_view",
+    false,
+  ]);
   assert.equal(
     await p.evaluate(
       () => window.dataLayer.find((a) => a[0] === "config")[2].send_page_view,
